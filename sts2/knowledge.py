@@ -1095,9 +1095,22 @@ class KnowledgeBase:
 
     def id_to_name(self, entity_id: str) -> str:
         """Convert a game ID like CARD.BASH to a display name."""
-        card = self._cards_by_id.get(entity_id)
-        if card:
-            return f"{card.name} ({card.character})"
+        from sts2.identities import canonical_id
+        # Try exact, then canonical, then common Fool suffix variants
+        candidates = [entity_id, canonical_id(entity_id)]
+        if entity_id.endswith("_FOOL_FOOL"):
+            candidates.append(entity_id.replace("_FOOL_FOOL", "_FOOL"))
+        if entity_id.endswith("_FOOL") and not entity_id.endswith("_FOOL_FOOL"):
+            candidates.append(entity_id + "_FOOL")  # reverse: save has single, catalog had double
+        for cid in candidates:
+            card = self._cards_by_id.get(cid)
+            if card and card.character != "Unknown":
+                return f"{card.name} ({card.character})"
+        # Fall back to any match (including discovered Unknown)
+        for cid in candidates:
+            card = self._cards_by_id.get(cid)
+            if card:
+                return f"{card.name} ({card.character})"
         relic = self._relics_by_id.get(entity_id)
         if relic:
             return relic.name

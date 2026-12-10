@@ -4147,7 +4147,7 @@
     ]
   },
   {
-    "id": "CARD.DEFEND_FOOL_FOOL",
+    "id": "CARD.DEFEND_FOOL",
     "name": "Defend",
     "character": "Fool",
     "cost": "1",
@@ -4766,7 +4766,7 @@
     ]
   },
   {
-    "id": "CARD.STRIKE_FOOL_FOOL",
+    "id": "CARD.STRIKE_FOOL",
     "name": "Strike",
     "character": "Fool",
     "cost": "1",

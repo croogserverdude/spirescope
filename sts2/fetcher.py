@@ -279,7 +279,9 @@ def _suffix_colliding_fallbacks(records: list[dict], unmatched: list[bool]) -> N
         character = str(r.get("character", ""))
         if fallback and r["id"] in {"CARD.STRIKE", "CARD.DEFEND"} and character:
             suffix = re.sub(r"[^A-Z0-9]+", "_", character.upper()).strip("_")
-            r["id"] = f"{r['id']}_{suffix}"
+            # Avoid double-suffix when the derived id already ends with the character
+            if not r["id"].endswith(f"_{suffix}"):
+                r["id"] = f"{r['id']}_{suffix}"
 
 
 def _drop_identity_collisions(records: list[dict], source: str, label: str) -> list[dict]:

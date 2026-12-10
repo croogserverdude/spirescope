@@ -24,6 +24,11 @@ LEGACY_TO_NATIVE = {
     "RELIC.THE_CHOSEN_CHEESE": "RELIC.CHOSEN_CHEESE",
     "POTION.CLARITY_EXTRACT": "POTION.CLARITY",
     "BOSS.AEONGLASS": "MONSTER.AEONGLASS",
+    # Fool starter cards: scraper double-suffixed; game uses single suffix
+    "CARD.STRIKE_FOOL_FOOL": "CARD.STRIKE_FOOL",
+    "CARD.DEFEND_FOOL_FOOL": "CARD.DEFEND_FOOL",
+    # Common save variants that omit the character suffix
+    "CARD.FOOLISH_SHOT": "CARD.FOOLISH_SHOT_FOOL",
 }
 
 # Registered monster models that are never enemies (v0.107.1 registry status

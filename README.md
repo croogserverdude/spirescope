@@ -41,7 +41,7 @@ A local-first intelligence dashboard for **Slay the Spire 2** — card/relic/ene
 
 ### Browse & Research
 
-- **Card Browser** — All cards across 5 characters with filters by character, type, rarity, cost, and keyword. Paginated (30 per page). Card pages show the upgraded Energy cost where upgrading changes it, and the Star cost Regent cards spend alongside Energy.
+- **Card Browser** — All cards across 6 characters with filters by character, type, rarity, cost, and keyword. Paginated (30 per page). Card pages show the upgraded Energy cost where upgrading changes it, and the Star cost Regent cards spend alongside Energy.
 - **Relic & Potion Browser** — Browse and filter all relics and potions
 - **Enemy Guides** — Boss patterns, elite strategies, and encounter tips
 - **Event Guide** — Optimal choices for every event

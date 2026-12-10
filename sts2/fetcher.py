@@ -305,6 +305,7 @@ def _drop_identity_collisions(records: list[dict], source: str, label: str) -> l
 
 _CHARACTER_SUFFIXES = {
     "ironclad", "silent", "defect", "necrobinder", "the-regent", "regent",
+    "fool", "the-fool",
     "colorless", "curse", "status",
 }
 
@@ -413,6 +414,8 @@ def _scrape_cards(html: str) -> list[dict]:
         # Normalize wiki character name to match app convention
         if character == "The Regent":
             character = "Regent"
+        elif character in ("The Fool", "Fool"):
+            character = "Fool"
         name = obj.get("name", "")
         # Prefer matching by name and character against existing data to
         # avoid ID mismatches

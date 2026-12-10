@@ -329,11 +329,12 @@ SYNC_API_KEY = os.environ.get("STS2_SYNC_KEY", "")
 COMMUNITY_SOURCES = os.environ.get("STS2_COMMUNITY_SOURCES", "all")
 
 # Characters
-CHARACTERS = ["Ironclad", "Silent", "Defect", "Necrobinder", "Regent"]
+CHARACTERS = ["Ironclad", "Silent", "Defect", "Necrobinder", "Regent", "Fool"]
 CHARACTER_IDS = {
     "CHARACTER.IRONCLAD": "Ironclad",
     "CHARACTER.SILENT": "Silent",
     "CHARACTER.DEFECT": "Defect",
     "CHARACTER.NECROBINDER": "Necrobinder",
     "CHARACTER.REGENT": "Regent",
+    "CHARACTER.FOOL": "Fool",
 }

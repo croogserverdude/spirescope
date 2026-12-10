@@ -39,33 +39,6 @@
     "no_upgrade": false
   },
   {
-    "id": "CARD.APOTHEOSIS",
-    "name": "Apotheosis",
-    "character": "Colorless",
-    "cost": "2",
-    "type": "Skill",
-    "rarity": "Ancient",
-    "description": "Innate. Upgrade ALL your cards. Exhaust.",
-    "keywords": [
-      "Exhaust",
-      "Innate"
-    ]
-  },
-  {
-    "id": "CARD.APPARITION",
-    "name": "Apparition",
-    "character": "Colorless",
-    "cost": "1",
-    "type": "Skill",
-    "rarity": "Ancient",
-    "description": "Ethereal. Gain 1 Intangible. Exhaust.",
-    "keywords": [
-      "Exhaust",
-      "Ethereal",
-      "Intangible"
-    ]
-  },
-  {
     "id": "CARD.AUTOMATION",
     "name": "Automation",
     "character": "Colorless",
@@ -157,34 +130,6 @@
     "no_upgrade": false
   },
   {
-    "id": "CARD.BRIGHTEST_FLAME",
-    "name": "Brightest Flame",
-    "character": "Event",
-    "cost": "0",
-    "type": "Skill",
-    "rarity": "Event",
-    "description": "Gain 2 Energy. Draw 2 cards. Lose 2 Max HP.",
-    "keywords": [
-      "Draw"
-    ],
-    "description_upgraded": "Gain 3 Energy. Draw 3 cards. Lose 2 Max HP.",
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "",
-    "mp_only": false,
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.BYRD_SWOOP",
-    "name": "Byrd Swoop",
-    "character": "Colorless",
-    "cost": "0",
-    "type": "Attack",
-    "rarity": "Event",
-    "description": "Deal 14 damage."
-  },
-  {
     "id": "CARD.CALAMITY",
     "name": "Calamity",
     "character": "Colorless",
@@ -260,16 +205,17 @@
     "no_upgrade": false
   },
   {
-    "id": "CARD.DESPAIR",
-    "name": "Despair",
+    "id": "CARD.DEPRECATED_CARD",
+    "name": "Deprecated Card",
     "character": "Colorless",
-    "cost": "Unplayable",
-    "type": "Skill",
-    "rarity": "Common",
-    "description": "For every 1 Doom you apply, gain 1 Block.",
+    "cost": "0",
+    "type": "Status",
+    "rarity": "Special",
+    "description": "This card was removed in a recent update. Draw 1 card. Remove this from your Deck. Exhaust.",
     "description_upgraded": "",
     "keywords": [
-      "Block"
+      "Exhaust",
+      "Draw"
     ]
   },
   {
@@ -292,15 +238,6 @@
     "no_upgrade": false
   },
   {
-    "id": "CARD.DISINTEGRATION",
-    "name": "Disintegration",
-    "character": "Colorless",
-    "cost": "Unplayable",
-    "type": "Status",
-    "rarity": "Status",
-    "description": "At the end of your turn, take 6 damage."
-  },
-  {
     "id": "CARD.DRAMATIC_ENTRANCE",
     "name": "Dramatic Entrance",
     "character": "Colorless",
@@ -319,19 +256,6 @@
     "fetched_at": "2026-09-15",
     "cost_upgraded": "",
     "no_upgrade": false
-  },
-  {
-    "id": "CARD.ENLIGHTENMENT",
-    "name": "Enlightenment",
-    "character": "Colorless",
-    "cost": "0",
-    "type": "Skill",
-    "rarity": "Event",
-    "description": "Reduce the cost of ALL cards in your Hand to 1 this turn. Exhaust.",
-    "description_upgraded": "",
-    "keywords": [
-      "Exhaust"
-    ]
   },
   {
     "id": "CARD.ENTROPY",
@@ -388,15 +312,6 @@
     "no_upgrade": false
   },
   {
-    "id": "CARD.EXTERMINATE",
-    "name": "Exterminate",
-    "character": "Colorless",
-    "cost": "1",
-    "type": "Attack",
-    "rarity": "Event",
-    "description": "Deal 3 damage 4 times to ALL enemies."
-  },
-  {
     "id": "CARD.FASTEN",
     "name": "Fasten",
     "character": "Colorless",
@@ -414,18 +329,6 @@
     "fetched_at": "2026-09-15",
     "cost_upgraded": "",
     "no_upgrade": false
-  },
-  {
-    "id": "CARD.FEEDING_FRENZY",
-    "name": "Feeding Frenzy",
-    "character": "Colorless",
-    "cost": "0",
-    "type": "Skill",
-    "rarity": "Event",
-    "description": "Gain 5 Strength this turn.",
-    "keywords": [
-      "Strength"
-    ]
   },
   {
     "id": "CARD.FINESSE",
@@ -486,25 +389,6 @@
     "no_upgrade": false
   },
   {
-    "id": "CARD.FUEL",
-    "name": "Fuel",
-    "character": "Token",
-    "cost": "0",
-    "type": "Skill",
-    "rarity": "Token",
-    "description": "Gain 1 Energy. Exhaust.",
-    "description_upgraded": "Gain 2 Energy. Exhaust.",
-    "keywords": [
-      "Exhaust"
-    ],
-    "star_cost": "",
-    "mp_only": false,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
     "id": "CARD.GANG_UP",
     "name": "Gang Up",
     "character": "Colorless",
@@ -520,15 +404,6 @@
     "fetched_at": "2026-09-15",
     "cost_upgraded": "",
     "no_upgrade": false
-  },
-  {
-    "id": "CARD.GIANT_ROCK",
-    "name": "Giant Rock",
-    "character": "Colorless",
-    "cost": "1",
-    "type": "Attack",
-    "rarity": "Token",
-    "description": "Deal 16 damage."
   },
   {
     "id": "CARD.GOLD_AXE",
@@ -565,31 +440,14 @@
     "no_upgrade": false
   },
   {
-    "id": "CARD.HIDDEN_CACHE",
-    "name": "Hidden Cache",
-    "character": "Regent",
-    "cost": "1",
-    "type": "Skill",
-    "rarity": "Common",
-    "description": "Gain 1 Star. Next turn, gain 3 Star.",
-    "keywords": [],
-    "description_upgraded": "Gain 1 Star. Next turn, gain 4 Star.",
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "",
-    "mp_only": false,
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
     "id": "CARD.HIDDEN_GEM",
     "name": "Hidden Gem",
     "character": "Colorless",
     "cost": "1",
     "type": "Skill",
     "rarity": "Rare",
-    "description": "A random card in your Draw Pile without Replay gains Replay 2.",
-    "description_upgraded": "A random card in your Draw Pile without Replay gains Replay 3.",
+    "description": "A random card without Replay in your Draw Pile gains Replay 2.",
+    "description_upgraded": "A random card without Replay in your Draw Pile gains Replay 3.",
     "keywords": [
       "Draw"
     ],
@@ -607,8 +465,8 @@
     "cost": "1",
     "type": "Skill",
     "rarity": "Uncommon",
-    "description": "ALL allies draw 2 cards. Exhaust.",
-    "description_upgraded": "ALL allies draw 3 cards. Exhaust.",
+    "description": "ALL players draw 2 cards. Exhaust.",
+    "description_upgraded": "ALL players draw 3 cards. Exhaust.",
     "keywords": [
       "Exhaust",
       "Draw"
@@ -619,19 +477,6 @@
     "mp_only": true,
     "cost_upgraded": "",
     "no_upgrade": false
-  },
-  {
-    "id": "CARD.IMPALE",
-    "name": "Impale",
-    "character": "Colorless",
-    "cost": "Unplayable",
-    "type": "Skill",
-    "rarity": "Common",
-    "description": "Deal 6 damage. Apply 2 Poison.",
-    "description_upgraded": "",
-    "keywords": [
-      "Poison"
-    ]
   },
   {
     "id": "CARD.IMPATIENCE",
@@ -697,8 +542,8 @@
     "cost": "3",
     "type": "Attack",
     "rarity": "Rare",
-    "description": "Deal 25 damage. Add 3 random 0 Energy cards into your Hand.",
-    "description_upgraded": "Deal 30 damage. Add 3 random Upgraded 0 Energy cards into your Hand.",
+    "description": "Deal 25 damage. Add 3 random 01 Energy cards into your Hand.",
+    "description_upgraded": "Deal 30 damage. Add 3 random Upgraded 01 Energy cards into your Hand.",
     "keywords": [],
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
@@ -725,15 +570,6 @@
     "no_upgrade": false
   },
   {
-    "id": "CARD.LANTERN_KEY",
-    "name": "Lantern Key",
-    "character": "Colorless",
-    "cost": "Unplayable",
-    "type": "Quest",
-    "rarity": "Quest",
-    "description": "Unplayable. Unlocks a special event in the next Act."
-  },
-  {
     "id": "CARD.LIFT",
     "name": "Lift",
     "character": "Colorless",
@@ -747,27 +583,6 @@
     ],
     "star_cost": "",
     "mp_only": true,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.LUMINESCE",
-    "name": "Luminesce",
-    "character": "Token",
-    "type": "Skill",
-    "rarity": "Token",
-    "energy": "",
-    "description": "Retain. Gain 2 Energy. Exhaust.",
-    "keywords": [
-      "Exhaust",
-      "Retain"
-    ],
-    "cost": "0",
-    "description_upgraded": "Retain. Gain 3 Energy. Exhaust.",
-    "star_cost": "",
-    "mp_only": false,
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
     "cost_upgraded": "",
@@ -792,15 +607,6 @@
     "fetched_at": "2026-09-15",
     "cost_upgraded": "",
     "no_upgrade": false
-  },
-  {
-    "id": "CARD.MAUL",
-    "name": "Maul",
-    "character": "Colorless",
-    "cost": "1",
-    "type": "Attack",
-    "rarity": "Ancient",
-    "description": "Deal 5 damage twice. Increase the damage of ALL Maul cards by 1 this combat."
   },
   {
     "id": "CARD.MAYHEM",
@@ -862,54 +668,15 @@
     "no_upgrade": false
   },
   {
-    "id": "CARD.MIND_ROT",
-    "name": "Mind Rot",
-    "character": "Colorless",
-    "cost": "Unplayable",
-    "type": "Status",
-    "rarity": "Status",
-    "description": "Draw 1 fewer card each turn.",
-    "keywords": [
-      "Draw"
-    ]
-  },
-  {
-    "id": "CARD.MINION_DIVE_BOMB",
-    "name": "Minion Dive Bomb",
+    "id": "CARD.MY_SHINIES",
+    "name": "My Shinies",
     "character": "Colorless",
     "cost": "1",
     "type": "Attack",
-    "rarity": "Token",
-    "description": "Deal 13 damage. Exhaust.",
-    "keywords": [
-      "Exhaust"
-    ]
-  },
-  {
-    "id": "CARD.MINION_SACRIFICE",
-    "name": "Minion Sacrifice",
-    "character": "Colorless",
-    "cost": "0",
-    "type": "Skill",
-    "rarity": "Token",
-    "description": "Gain 9 Block. Exhaust.",
-    "keywords": [
-      "Block",
-      "Exhaust"
-    ]
-  },
-  {
-    "id": "CARD.MINION_STRIKE",
-    "name": "Minion Strike",
-    "character": "Colorless",
-    "cost": "0",
-    "type": "Attack",
-    "rarity": "Token",
-    "description": "Deal 7 damage. Draw 1 card. Exhaust.",
-    "keywords": [
-      "Exhaust",
-      "Draw"
-    ]
+    "rarity": "Rare",
+    "description": "Deal 2 damage. Hits an additional time for every 25 Gold you have.",
+    "description_upgraded": "Deal 3 damage. Hits an additional time for every 25 Gold you have.",
+    "keywords": []
   },
   {
     "id": "CARD.NOSTALGIA",
@@ -1013,6 +780,25 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.PRODUCTION",
+    "name": "Production",
+    "character": "Colorless",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "Gain 2 Energy. Exhaust.",
+    "description_upgraded": "Gain 3 Energy. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ],
+    "star_cost": "",
+    "mp_only": false,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.PROLONG",
     "name": "Prolong",
     "character": "Colorless",
@@ -1092,27 +878,6 @@
     "no_upgrade": false
   },
   {
-    "id": "CARD.RELAX",
-    "name": "Relax",
-    "character": "Event",
-    "cost": "3",
-    "type": "Skill",
-    "rarity": "Event",
-    "description": "Gain 16 Block. Next turn, draw 2 cards and gain 2 Energy. Exhaust.",
-    "description_upgraded": "Gain 18 Block. Next turn, draw 3 cards and gain 3 Energy. Exhaust.",
-    "keywords": [
-      "Block",
-      "Exhaust",
-      "Draw"
-    ],
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "",
-    "mp_only": false,
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
     "id": "CARD.REND",
     "name": "Rend",
     "character": "Colorless",
@@ -1173,8 +938,8 @@
     "cost": "1",
     "type": "Attack",
     "rarity": "Uncommon",
-    "description": "Deal 12 damage. Retain your Hand this turn.",
-    "description_upgraded": "Deal 16 damage. Retain your Hand this turn.",
+    "description": "Deal 10 damage. Retain your Hand this turn.",
+    "description_upgraded": "Deal 14 damage. Retain your Hand this turn.",
     "keywords": [
       "Retain"
     ],
@@ -1299,15 +1064,6 @@
     "no_upgrade": false
   },
   {
-    "id": "CARD.SLOTH",
-    "name": "Sloth",
-    "character": "Colorless",
-    "cost": "Unplayable",
-    "type": "Status",
-    "rarity": "Status",
-    "description": "You cannot play more than 3 cards each turn."
-  },
-  {
     "id": "CARD.SPLASH",
     "name": "Splash",
     "character": "Colorless",
@@ -1323,28 +1079,6 @@
     "mp_only": false,
     "cost_upgraded": "",
     "no_upgrade": false
-  },
-  {
-    "id": "CARD.SPOILS_MAP",
-    "name": "Spoils Map",
-    "character": "Colorless",
-    "cost": "Unplayable",
-    "type": "Quest",
-    "rarity": "Quest",
-    "description": "Unplayable. Marks a site of 600 extra Gold in the next Act."
-  },
-  {
-    "id": "CARD.SQUASH",
-    "name": "Squash",
-    "character": "Colorless",
-    "type": "Attack",
-    "rarity": "Event",
-    "energy": "",
-    "description": "Deal 10 damage. Apply 2 Vulnerable.",
-    "keywords": [
-      "Vulnerable"
-    ],
-    "cost": "1"
   },
   {
     "id": "CARD.STRATAGEM",
@@ -1366,19 +1100,6 @@
     "no_upgrade": false
   },
   {
-    "id": "CARD.SWEEPING_GAZE",
-    "name": "Sweeping Gaze",
-    "character": "Colorless",
-    "cost": "0",
-    "type": "Attack",
-    "rarity": "Token",
-    "description": "Ethereal. Osty deals 10 damage to a random enemy. Exhaust.",
-    "keywords": [
-      "Exhaust",
-      "Ethereal"
-    ]
-  },
-  {
     "id": "CARD.TAG_TEAM",
     "name": "Tag Team",
     "character": "Colorless",
@@ -1392,6 +1113,24 @@
     "mp_only": true,
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
+    "id": "CARD.THE_BALL",
+    "name": "The Ball",
+    "character": "Colorless",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "description": "Deal 10 damage. Increase this card's damage by 10 this combat and give it to a random ally.",
+    "description_upgraded": "Deal 10 damage. Increase this card's damage by 15 this combat and give it to a random ally.",
+    "keywords": [],
+    "last_changed": "v0.109.0",
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "",
+    "mp_only": true,
     "cost_upgraded": "",
     "no_upgrade": false
   },
@@ -1505,26 +1244,6 @@
     "no_upgrade": false
   },
   {
-    "id": "CARD.VOID",
-    "name": "Void",
-    "character": "Status",
-    "cost": "Unplayable",
-    "type": "Status",
-    "rarity": "Status",
-    "description": "Unplayable. Ethereal. Whenever you draw this card, lose 1 Energy.",
-    "description_upgraded": "Unplayable. Ethereal. Whenever you draw this card, lose 1 Energy.",
-    "keywords": [
-      "Ethereal",
-      "Draw"
-    ],
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "",
-    "mp_only": false,
-    "cost_upgraded": "",
-    "no_upgrade": true
-  },
-  {
     "id": "CARD.VOLLEY",
     "name": "Volley",
     "character": "Colorless",
@@ -1540,48 +1259,6 @@
     "mp_only": false,
     "cost_upgraded": "",
     "no_upgrade": false
-  },
-  {
-    "id": "CARD.WASTE_AWAY",
-    "name": "Waste Away",
-    "character": "Token",
-    "cost": "Unplayable",
-    "type": "Status",
-    "rarity": "Token",
-    "description": "Gain 1 less 1 Energy per turn.",
-    "description_upgraded": "Gain 1 less 1 Energy per turn.",
-    "keywords": [],
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "",
-    "mp_only": false,
-    "cost_upgraded": "",
-    "no_upgrade": true
-  },
-  {
-    "id": "CARD.WHISTLE",
-    "name": "Whistle",
-    "character": "Colorless",
-    "cost": "3",
-    "type": "Attack",
-    "rarity": "Ancient",
-    "description": "Deal 33 damage. Stun the enemy. Exhaust.",
-    "keywords": [
-      "Exhaust"
-    ]
-  },
-  {
-    "id": "CARD.WISH",
-    "name": "Wish",
-    "character": "Colorless",
-    "cost": "0",
-    "type": "Skill",
-    "rarity": "Ancient",
-    "description": "Put a card from your Draw Pile into your Hand. Exhaust.",
-    "keywords": [
-      "Exhaust",
-      "Draw"
-    ]
   },
   {
     "id": "CARD.ASCENDERS_BANE",
@@ -1732,7 +1409,7 @@
     "cost": "Unplayable",
     "type": "Curse",
     "rarity": "Curse",
-    "description": "Unplayable. Ethereal. Innate. Eternal.",
+    "description": "Unplayable. Innate. Ethereal. Eternal.",
     "description_upgraded": "Unplayable. Ethereal. Innate. Eternal.",
     "keywords": [
       "Ethereal",
@@ -1911,8 +1588,8 @@
     "cost": "2",
     "type": "Attack",
     "rarity": "Rare",
-    "description": "Deal 18 damage. Add a 0 Energy copy of this card into your Discard Pile.",
-    "description_upgraded": "Deal 23 damage. Add a 0 Energy copy of this card into your Discard Pile.",
+    "description": "Deal 18 damage. Add a 01 Energy copy of this card into your Discard Pile.",
+    "description_upgraded": "Deal 23 damage. Add a 01 Energy copy of this card into your Discard Pile.",
     "keywords": [
       "Discard"
     ],
@@ -1930,12 +1607,12 @@
     "type": "Attack",
     "rarity": "Rare",
     "energy": "",
-    "description": "Deal 10 damage. Put ALL 0 Energy cards from your Discard Pile into your Hand.",
+    "description": "Deal 10 damage. Put ALL 01 Energy cards from your Discard Pile into your Hand.",
     "keywords": [
       "Discard"
     ],
     "cost": "2",
-    "description_upgraded": "Deal 14 damage. Put ALL 0 Energy cards from your Discard Pile into your Hand.",
+    "description_upgraded": "Deal 14 damage. Put ALL 01 Energy cards from your Discard Pile into your Hand.",
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
     "star_cost": "",
@@ -2354,12 +2031,12 @@
     "character": "Defect",
     "cost": "1",
     "type": "Skill",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Gain 5 Block.",
     "keywords": [
       "Block"
     ],
-    "description_upgraded": ""
+    "description_upgraded": "Gain 8 Block."
   },
   {
     "id": "CARD.DEFRAGMENT",
@@ -2405,7 +2082,7 @@
     "character": "Defect",
     "cost": "1",
     "type": "Skill",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Evoke your rightmost Orb twice.",
     "description_upgraded": "Evoke your rightmost Orb twice.",
     "keywords": [
@@ -2482,8 +2159,8 @@
     "cost": "2",
     "type": "Power",
     "rarity": "Uncommon",
-    "description": "The first time you play a 0 Energy Attack each turn, return it to your Hand.",
-    "description_upgraded": "The first time you play a 0 Energy Attack each turn, return it to your Hand.",
+    "description": "The first time you play a 01 Energy Attack each turn, return it to your Hand.",
+    "description_upgraded": "The first time you play a 01 Energy Attack each turn, return it to your Hand.",
     "keywords": [],
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
@@ -2499,8 +2176,8 @@
     "cost": "1",
     "type": "Skill",
     "rarity": "Uncommon",
-    "description": "Gain 13 Block. Add 2 Wound into your Discard Pile.",
-    "description_upgraded": "Gain 17 Block. Add 2 Wound into your Discard Pile.",
+    "description": "Gain 13 Block. Add 2 Wounds into your Discard Pile.",
+    "description_upgraded": "Gain 17 Block. Add 2 Wounds into your Discard Pile.",
     "keywords": [
       "Block",
       "Discard",
@@ -2709,6 +2386,27 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.HIBERNATE",
+    "name": "Hibernate",
+    "character": "Defect",
+    "cost": "2",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "This turn, your Frost grants ALL allies Block. Channel 2 Frost.",
+    "description_upgraded": "This turn, your Frost grants ALL allies Block. Channel 3 Frost.",
+    "keywords": [
+      "Block",
+      "Channel",
+      "Frost"
+    ],
+    "star_cost": "",
+    "mp_only": true,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.HOLOGRAM",
     "name": "Hologram",
     "character": "Defect",
@@ -2812,14 +2510,33 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.IMITATION_LEARNING",
+    "name": "Imitation Learning",
+    "character": "Defect",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Rare",
+    "description": "Choose another player. The next 2 times they play a Power, you play a copy of it. Exhaust.",
+    "description_upgraded": "Choose another player. The next 3 times they play a Power, you play a copy of it. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ],
+    "star_cost": "",
+    "mp_only": true,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.ITERATION",
     "name": "Iteration",
     "character": "Defect",
     "cost": "1",
     "type": "Power",
     "rarity": "Uncommon",
-    "description": "The first time you draw a Status card each turn, draw 2 cards.",
-    "description_upgraded": "The first time you draw a Status card each turn, draw 3 cards.",
+    "description": "The first time you draw a Status each turn, draw 2 cards.",
+    "description_upgraded": "The first time you draw a Status each turn, draw 3 cards.",
     "keywords": [
       "Draw"
     ],
@@ -2952,8 +2669,8 @@
     "cost": "1",
     "type": "Attack",
     "rarity": "Common",
-    "description": "Deal 11 damage. Reduce this card's cost to 0 Energy.",
-    "description_upgraded": "Deal 15 damage. Reduce this card's cost to 0 Energy.",
+    "description": "Deal 11 damage. Reduce this card's cost to 0 1 Energy.",
+    "description_upgraded": "Deal 15 damage. Reduce this card's cost to 0 1 Energy.",
     "keywords": [],
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
@@ -2999,6 +2716,23 @@
     "fetched_at": "2026-09-15",
     "star_cost": "",
     "mp_only": false,
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
+    "id": "CARD.ONE_FOR_ALL",
+    "name": "One for All",
+    "character": "Defect",
+    "cost": "1",
+    "type": "Power",
+    "rarity": "Rare",
+    "description": "EVERYONE'S 0 1 Energy Attacks deal 3 additional damage.",
+    "description_upgraded": "EVERYONE'S 0 1 Energy Attacks deal 4 additional damage.",
+    "keywords": [],
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "",
+    "mp_only": true,
     "cost_upgraded": "",
     "no_upgrade": false
   },
@@ -3111,8 +2845,8 @@
     "cost": "2",
     "type": "Attack",
     "rarity": "Uncommon",
-    "description": "Deal 13 damage. Draw 1 card. Whenever you create a Status, reduce this card's cost by 1 Energy until played.",
-    "description_upgraded": "Deal 14 damage. Draw 2 cards. Whenever you create a Status, reduce this card's cost by 1 Energy until played.",
+    "description": "Deal 13 damage. Draw 1 card. Whenever you create a Status, reduce this card's cost by 1 1 Energy until played.",
+    "description_upgraded": "Deal 14 damage. Draw 2 cards. Whenever you create a Status, reduce this card's cost by 1 1 Energy until played.",
     "keywords": [
       "Draw"
     ],
@@ -3124,19 +2858,38 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.SCAVENGE",
+    "name": "Scavenge",
+    "character": "Defect",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "Exhaust a card. Next turn, gain 2 Energy.",
+    "description_upgraded": "Exhaust a card. Next turn, gain 3 Energy.",
+    "keywords": [
+      "Exhaust"
+    ],
+    "star_cost": "",
+    "mp_only": false,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.SCRAPE",
     "name": "Scrape",
     "character": "Defect",
     "type": "Attack",
     "rarity": "Uncommon",
     "energy": "",
-    "description": "Deal 7 damage. Draw 4 cards. Discard all cards drawn this way that do not cost 0 Energy.",
+    "description": "Deal 7 damage. Draw 4 cards. Discard all cards drawn this way that do not cost 0 1 Energy.",
     "keywords": [
       "Draw",
       "Discard"
     ],
     "cost": "1",
-    "description_upgraded": "Deal 10 damage. Draw 5 cards. Discard all cards drawn this way that do not cost 0 Energy.",
+    "description_upgraded": "Deal 10 damage. Draw 5 cards. Discard all cards drawn this way that do not cost 0 1 Energy.",
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
     "star_cost": "",
@@ -3285,10 +3038,10 @@
     "character": "Defect",
     "cost": "1",
     "type": "Attack",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Deal 6 damage.",
     "keywords": [],
-    "description_upgraded": ""
+    "description_upgraded": "Deal 9 damage."
   },
   {
     "id": "CARD.SUBROUTINE",
@@ -3390,13 +3143,33 @@
     "cost": "2",
     "type": "Attack",
     "rarity": "Uncommon",
-    "description": "Deal 14 damage. The next Power you play costs 0 Energy.",
+    "description": "Deal 14 damage. The next Power you play costs 0 1 Energy.",
     "keywords": [],
-    "description_upgraded": "Deal 20 damage. The next Power you play costs 0 Energy.",
+    "description_upgraded": "Deal 20 damage. The next Power you play costs 0 1 Energy.",
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
     "star_cost": "",
     "mp_only": false,
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
+    "id": "CARD.TURBO",
+    "name": "TURBO",
+    "character": "Defect",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Common",
+    "description": "Gain 2 Energy. Add a Void into your Discard Pile.",
+    "description_upgraded": "Gain 3 Energy. Add a Void into your Discard Pile.",
+    "keywords": [
+      "Discard",
+      "Void"
+    ],
+    "star_cost": "",
+    "mp_only": false,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
     "cost_upgraded": "",
     "no_upgrade": false
   },
@@ -3544,7 +3317,7 @@
     "character": "Defect",
     "cost": "1",
     "type": "Skill",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Channel 1 Lightning.",
     "description_upgraded": "Channel 1 Lightning.",
     "keywords": [
@@ -3559,12 +3332,33 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.ABUNDANCE_EVENT",
+    "name": "Abundance",
+    "character": "Event",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Ancient",
+    "description": "Choose 1 of 3 Upgraded Powers to add into your Hand. It's free to play this turn. Exhaust.",
+    "description_upgraded": "Choose 1 of 3 Upgraded Powers to add into your Hand. It's free to play this turn. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ],
+    "introduced": "v0.109.0",
+    "branch": "beta",
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "",
+    "mp_only": false,
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.APOTHEOSIS_EVENT",
     "name": "Apotheosis",
     "character": "Event",
     "cost": "2",
     "type": "Skill",
-    "rarity": "Event",
+    "rarity": "Ancient",
     "description": "Innate. Upgrade ALL your cards. Exhaust.",
     "description_upgraded": "Innate. Upgrade ALL your cards. Exhaust.",
     "keywords": [
@@ -3584,7 +3378,7 @@
     "character": "Event",
     "cost": "1",
     "type": "Skill",
-    "rarity": "Event",
+    "rarity": "Ancient",
     "description": "Ethereal. Gain 1 Intangible. Exhaust.",
     "description_upgraded": "Gain 1 Intangible. Exhaust.",
     "keywords": [
@@ -3592,6 +3386,25 @@
       "Ethereal",
       "Intangible"
     ],
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "",
+    "mp_only": false,
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
+    "id": "CARD.BRIGHTEST_FLAME",
+    "name": "Brightest Flame",
+    "character": "Event",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Ancient",
+    "description": "Gain 2 Energy. Draw 2 cards. Lose 2 Max HP.",
+    "keywords": [
+      "Draw"
+    ],
+    "description_upgraded": "Gain 3 Energy. Draw 3 cards. Lose 2 Max HP.",
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
     "star_cost": "",
@@ -3651,6 +3464,17 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.DINGY_DAGGER_EVENT",
+    "name": "Dingy Dagger",
+    "character": "Event",
+    "cost": "0",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 7 damage. Can be upgraded any number of times.",
+    "description_upgraded": "",
+    "keywords": []
+  },
+  {
     "id": "CARD.DISTRACTION",
     "name": "Distraction",
     "character": "Event",
@@ -3693,8 +3517,8 @@
     "cost": "0",
     "type": "Skill",
     "rarity": "Event",
-    "description": "Reduce the cost of ALL cards in your Hand to 1 this turn. Exhaust.",
-    "description_upgraded": "Reduce the cost of ALL cards in your Hand to 1 this combat. Exhaust.",
+    "description": "Reduce the cost of ALL cards in your Hand to 1 this turn.",
+    "description_upgraded": "Reduce the cost of ALL cards in your Hand to 1 this combat.",
     "keywords": [
       "Exhaust"
     ],
@@ -3761,6 +3585,17 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.GOD_BYRD_EVENT",
+    "name": "God Byrd",
+    "character": "Event",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "At the start of your next turn, deal 30 damage to ALL enemies.",
+    "description_upgraded": "At the start of your next turn, deal 40 damage to ALL enemies.",
+    "keywords": []
+  },
+  {
     "id": "CARD.HELLO_WORLD",
     "name": "Hello World",
     "character": "Event",
@@ -3778,12 +3613,29 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.MAD_SCIENCE",
+    "name": "Mad Science",
+    "character": "Event",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "Event",
+    "description": "Customized at Tinker Time. Its card type and effects depend on your choices.",
+    "description_upgraded": "Innate. Its card type and effects depend on your choices at Tinker Time.",
+    "keywords": [],
+    "fetched_from": "reviewed native model and wiki.gg variants",
+    "fetched_at": "2026-09-22",
+    "star_cost": "",
+    "mp_only": false,
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.MAUL_EVENT",
     "name": "Maul",
     "character": "Event",
     "cost": "1",
     "type": "Attack",
-    "rarity": "Event",
+    "rarity": "Ancient",
     "description": "Deal 5 damage twice. Increase the damage of ALL Maul cards by 2 this combat.",
     "description_upgraded": "Deal 6 damage twice. Increase the damage of ALL Maul cards by 3 this combat.",
     "keywords": [],
@@ -3815,12 +3667,41 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.MIGHTY_SHIELD_EVENT",
+    "name": "Mighty Shield",
+    "character": "Event",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Gain 20 Block. Add 3 Dazed into your Draw Pile.",
+    "description_upgraded": "Gain 25 Block. Add 3 Dazed into your Draw Pile.",
+    "keywords": [
+      "Block",
+      "Draw",
+      "Daze"
+    ]
+  },
+  {
+    "id": "CARD.MIGHTY_WEAPON_EVENT",
+    "name": "Mighty Weapon",
+    "character": "Event",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 25 damage to ALL enemies. Add 2 Dazed into your Draw Pile.",
+    "description_upgraded": "Deal 30 damage to ALL enemies. Add 2 Dazed into your Draw Pile.",
+    "keywords": [
+      "Draw",
+      "Daze"
+    ]
+  },
+  {
     "id": "CARD.NEOWS_FURY",
     "name": "Neow's Fury",
     "character": "Event",
     "cost": "1",
     "type": "Attack",
-    "rarity": "Event",
+    "rarity": "Ancient",
     "description": "Deal 10 damage. Put up to 2 cards from your Discard Pile into your Hand. Exhaust.",
     "keywords": [
       "Exhaust",
@@ -3831,6 +3712,23 @@
     "fetched_at": "2026-09-15",
     "star_cost": "",
     "mp_only": false,
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
+    "id": "CARD.OUTMANEUVER",
+    "name": "Outmaneuver",
+    "character": "Event",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Event",
+    "description": "Next turn, gain 2 Energy.",
+    "description_upgraded": "Next turn, gain 3 Energy.",
+    "keywords": [],
+    "star_cost": "",
+    "mp_only": false,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
     "cost_upgraded": "",
     "no_upgrade": false
   },
@@ -3867,6 +3765,27 @@
     "mp_only": false,
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
+    "id": "CARD.RELAX",
+    "name": "Relax",
+    "character": "Event",
+    "cost": "3",
+    "type": "Skill",
+    "rarity": "Ancient",
+    "description": "Gain 16 Block. Next turn, draw 2 cards and gain 2 Energy. Exhaust.",
+    "description_upgraded": "Gain 18 Block. Next turn, draw 3 cards and gain 3 Energy. Exhaust.",
+    "keywords": [
+      "Block",
+      "Exhaust",
+      "Draw"
+    ],
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "",
+    "mp_only": false,
     "cost_upgraded": "",
     "no_upgrade": false
   },
@@ -3951,7 +3870,7 @@
     "character": "Event",
     "cost": "2",
     "type": "Attack",
-    "rarity": "Event",
+    "rarity": "Ancient",
     "description": "Deal 33 damage. Stun the enemy. Exhaust.",
     "description_upgraded": "Deal 44 damage. Stun the enemy. Exhaust.",
     "keywords": [
@@ -3970,7 +3889,7 @@
     "character": "Event",
     "cost": "0",
     "type": "Skill",
-    "rarity": "Event",
+    "rarity": "Ancient",
     "description": "Put a card from your Draw Pile into your Hand. Exhaust.",
     "description_upgraded": "Retain. Put a card from your Draw Pile into your Hand. Exhaust.",
     "keywords": [
@@ -3983,6 +3902,1109 @@
     "mp_only": false,
     "cost_upgraded": "",
     "no_upgrade": false
+  },
+  {
+    "id": "CARD.ALL_IS_WELL_FOOL",
+    "name": "All Is Well",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "description": "Whenever you create a Sadness, gain 4 Block.",
+    "description_upgraded": "Whenever you create a Sadness, gain 6 Block.",
+    "keywords": [
+      "Block"
+    ]
+  },
+  {
+    "id": "CARD.ANGUISH_FOOL",
+    "name": "Anguish",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 6 damage. Deals 6 additional damage for each Sadness you have created this combat.",
+    "description_upgraded": "Deal 7 damage. Deals 7 additional damage for each Sadness you have created this combat.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.ARCHERY_FOOL",
+    "name": "Archery",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Power",
+    "rarity": "Rare",
+    "description": "At the start of your turn, gain 6 Aim.",
+    "description_upgraded": "At the start of your turn, gain 8 Aim.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.ARROW_STAB_FOOL",
+    "name": "Arrow Stab",
+    "character": "Fool",
+    "cost": "2",
+    "type": "Attack",
+    "rarity": "Common",
+    "description": "Deal 13 damage. Gain 6 Aim.",
+    "description_upgraded": "Deal 15 damage. Gain 8 Aim.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.BLOSSOM_SHOT_FOOL",
+    "name": "Blossom Shot",
+    "character": "Fool",
+    "cost": "2",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Shoot an Arrow to deal 11 damage and gain Stretch equal to the damage dealt.",
+    "description_upgraded": "Shoot an Arrow to deal 14 damage and gain Stretch equal to the damage dealt.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.BLOT_OUT_THE_SKY_FOOL",
+    "name": "Blot out the Sky",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Add a random card that can Shoot into your Hand. It's free to play this turn. Exhaust.",
+    "description_upgraded": "Add a random card that can Shoot into your Hand. It's free to play this turn. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.BOUNCE_FOOL",
+    "name": "Bounce",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Rare",
+    "description": "Gain 8 Stretch. At the start of your next turn, return this to your Hand.",
+    "description_upgraded": "Gain 11 Stretch. At the start of your next turn, return this to your Hand.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.BOW_SMACK_FOOL",
+    "name": "Bow Smack",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 8 damage. If the enemy is Impaled, gain 1 Energy.",
+    "description_upgraded": "Deal 11 damage. If the enemy is Impaled, gain 1 Energy.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.BRACE_FOOL",
+    "name": "Brace",
+    "character": "Fool",
+    "cost": "X",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Gain 8 Aim X times.",
+    "description_upgraded": "Gain 11 Aim X times.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.BRIGHTEN_UP_FOOL",
+    "name": "Brighten Up",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Add 2 Sadness to your Hand. Add 2 Joy to your Hand. Exhaust.",
+    "description_upgraded": "Add 2 Sadness to your Hand. Add 3 Joy to your Hand. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.CHO_BARBS_FOOL",
+    "name": "Cho Barbs",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Common",
+    "description": "Gain 8 Block. Gain 2 Thorns this turn.",
+    "description_upgraded": "Gain 10 Block. Gain 3 Thorns this turn.",
+    "keywords": [
+      "Block",
+      "Thorns"
+    ]
+  },
+  {
+    "id": "CARD.CHO_CHORUS_FOOL",
+    "name": "Cho Chorus",
+    "character": "Fool",
+    "cost": "3",
+    "type": "Skill",
+    "rarity": "Rare",
+    "description": "Gain 14 Block. Play ALL \u201cWah\u201d and \u201cKi\u201d cards in your Hand.",
+    "description_upgraded": "Gain 18 Block. Play ALL \u201cWah\u201d and \u201cKi\u201d cards in your Hand.",
+    "keywords": [
+      "Block"
+    ]
+  },
+  {
+    "id": "CARD.CHO_FIRM_FOOL",
+    "name": "Cho Firm",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Common",
+    "description": "Gain 5 Block. If you have an Arrow, gain Block an additional time.",
+    "description_upgraded": "Gain 7 Block. If you have an Arrow, gain Block an additional time.",
+    "keywords": [
+      "Block"
+    ]
+  },
+  {
+    "id": "CARD.CHO_KI_FOOL",
+    "name": "Cho Ki",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Gain 8 Block. Regain any spent Stretch.",
+    "description_upgraded": "Gain 11 Block. Regain any spent Stretch.",
+    "keywords": [
+      "Block"
+    ]
+  },
+  {
+    "id": "CARD.CHO_LIMBS_FOOL",
+    "name": "Cho Limbs",
+    "character": "Fool",
+    "cost": "2",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Gain 5 Block twice. Costs 2 less 1 Energy if you have a Wah Melody or Ki Melody.",
+    "description_upgraded": "Gain 7 Block twice. Costs 2 less 1 Energy if you have a Wah Melody or Ki Melody.",
+    "keywords": [
+      "Block"
+    ]
+  },
+  {
+    "id": "CARD.CHO_READY_FOOL",
+    "name": "Cho Ready",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Common",
+    "description": "Gain 7 Block. Gain 3 Aim.",
+    "description_upgraded": "Gain 9 Block. Gain 4 Aim.",
+    "keywords": [
+      "Block"
+    ]
+  },
+  {
+    "id": "CARD.CODA_FOOL",
+    "name": "Coda",
+    "character": "Fool",
+    "cost": "6",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 40 damage. Costs 2 less 1 Energy for each Melody you have.",
+    "description_upgraded": "Deal 55 damage. Costs 2 less 1 Energy for each Melody you have.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.COMPOST_FOOL",
+    "name": "Compost",
+    "character": "Fool",
+    "cost": "0",
+    "type": "Power",
+    "rarity": "",
+    "description": "Whenever an enemy dies, ALL players gain 1 Energy.",
+    "description_upgraded": "Whenever an enemy dies, ALL players gain 2 Energy.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.COVERING_FIRE_FOOL",
+    "name": "Covering Fire",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Power",
+    "rarity": "",
+    "description": "Whenever you Shoot, allies gain 8 Block.",
+    "description_upgraded": "Whenever you Shoot, allies gain 11 Block.",
+    "keywords": [
+      "Block"
+    ]
+  },
+  {
+    "id": "CARD.DEEP_STRETCH_FOOL",
+    "name": "Deep Stretch",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Gain 7 Stretch. Draw 1 card.",
+    "description_upgraded": "Gain 10 Stretch. Draw 1 card.",
+    "keywords": [
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.DEFEND_FOOL_FOOL",
+    "name": "Defend",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Gain 5 Block.",
+    "description_upgraded": "Gain 8 Block.",
+    "keywords": [
+      "Block"
+    ]
+  },
+  {
+    "id": "CARD.DISLIKE_YOU_FOOL",
+    "name": "Dislike You",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 8 damage. The enemy takes 50% additional damage from Shots this turn.",
+    "description_upgraded": "Deal 9 damage. The enemy takes 75% additional damage from Shots this turn.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.DIVINE_SHOT_FOOL",
+    "name": "Divine Shot",
+    "character": "Fool",
+    "cost": "0",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Retain. Shoot an Arrow to deal 40 damage.",
+    "description_upgraded": "Retain. Shoot an Arrow to deal 50 damage.",
+    "keywords": [
+      "Retain"
+    ]
+  },
+  {
+    "id": "CARD.ECSTASY_FOOL",
+    "name": "Ecstasy",
+    "character": "Fool",
+    "cost": "2",
+    "type": "Power",
+    "rarity": "",
+    "description": "At the start of your turn, Transform 1 random Sadness in your Hand into Joy.",
+    "description_upgraded": "At the start of your turn, Transform 1 random Sadness in your Hand into Joy.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.ENCORE_FOOL",
+    "name": "Encore",
+    "character": "Fool",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Gain 1 Energy. Draw 2 cards. You can only play 1 more card this turn.",
+    "description_upgraded": "Gain 1 Energy. Draw 3 cards. You can only play 1 more card this turn.",
+    "keywords": [
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.ENNUI_FOOL",
+    "name": "Ennui",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Power",
+    "rarity": "",
+    "description": "At the start of your turn, add 1 Sadness to your Hand and draw 2 additional cards.",
+    "description_upgraded": "At the start of your turn, add 1 Sadness to your Hand and draw 3 additional cards.",
+    "keywords": [
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.ENRAPTURE_FOOL",
+    "name": "Enrapture",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Give another player 6 Vigor and 6 Stretch.",
+    "description_upgraded": "Give another player 9 Vigor and 9 Stretch.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.ENSEMBLE_FOOL",
+    "name": "Ensemble",
+    "character": "Fool",
+    "cost": "3",
+    "type": "Skill",
+    "rarity": "",
+    "description": "The next 4 cards played by other players are free to play. Exhaust.",
+    "description_upgraded": "The next 5 cards played by other players are free to play. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.EPIC_RETRIEVAL_FOOL",
+    "name": "Epic Retrieval",
+    "character": "Fool",
+    "cost": "2",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 15 damage. If this Dislodges an Arrow, gain 3 Energy.",
+    "description_upgraded": "Deal 20 damage. If this Dislodges an Arrow, gain 4 Energy.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.EXPLOSIVE_ARROWS_FOOL",
+    "name": "Explosive Arrows",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "description": "Whenever you Impale an enemy, deal 8 damage to ALL enemies.",
+    "description_upgraded": "Whenever you Impale an enemy, deal 11 damage to ALL enemies.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.FLORESCENCE_FOOL",
+    "name": "Florescence",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Rare",
+    "description": "Choose a card in your Hand to Transform into The Shot.",
+    "description_upgraded": "Choose a card in your Hand to Transform into The Shot+.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.FOOLISH_SHOT_FOOL",
+    "name": "Foolish Shot",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Shoot an Arrow to deal 15 damage.",
+    "description_upgraded": "Shoot an Arrow to deal 20 damage.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.GROWTH_FOOL",
+    "name": "Growth",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "Gain 8 Block. Transform 1 random Sadness in your Hand into a copy of this card.",
+    "description_upgraded": "Gain 11 Block. Transform 1 random Sadness in your Hand into a copy of this card.",
+    "keywords": [
+      "Block"
+    ]
+  },
+  {
+    "id": "CARD.HARMONIC_SHIELD_FOOL",
+    "name": "Harmonic Shield",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "Gain 4 Block. Gain 4 additional Block for each Melody you have.",
+    "description_upgraded": "Gain 6 Block. Gain 6 additional Block for each Melody you have.",
+    "keywords": [
+      "Block"
+    ]
+  },
+  {
+    "id": "CARD.HEAVY_SHOT_FOOL",
+    "name": "Heavy Shot",
+    "character": "Fool",
+    "cost": "2",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "description": "Shoot an Arrow to deal 16 damage. Aim affects this card 3 times.",
+    "description_upgraded": "Shoot an Arrow to deal 17 damage. Aim affects this card 4 times.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.HIDDEN_ROOTS_FOOL",
+    "name": "Hidden Roots",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Power",
+    "rarity": "",
+    "description": "At the start of your turn, gain 3 Stretch.",
+    "description_upgraded": "At the start of your turn, gain 4 Stretch.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.HOBBLING_SHOT_FOOL",
+    "name": "Hobbling Shot",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Shoot an Arrow to deal 13 damage and apply 1 Weak and Vulnerable.",
+    "description_upgraded": "Shoot an Arrow to deal 14 damage and apply 2 Weak and Vulnerable.",
+    "keywords": [
+      "Vulnerable",
+      "Weak"
+    ]
+  },
+  {
+    "id": "CARD.HONING_FOOL",
+    "name": "Honing",
+    "character": "Fool",
+    "cost": "3",
+    "type": "Power",
+    "rarity": "Rare",
+    "description": "Arrows deal double damage.",
+    "description_upgraded": "Arrows deal double damage.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.JEST_FOOL",
+    "name": "Jest",
+    "character": "Fool",
+    "cost": "2",
+    "type": "Skill",
+    "rarity": "Common",
+    "description": "Gain 15 Block. Add 1 Sadness into your Hand.",
+    "description_upgraded": "Gain 19 Block. Add 1 Sadness into your Hand.",
+    "keywords": [
+      "Block"
+    ]
+  },
+  {
+    "id": "CARD.KI_CHANT_FOOL",
+    "name": "Ki Chant",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Look at the top 3 cards of your Draw Pile. Choose 1 to add to your Hand and discard the rest.",
+    "description_upgraded": "Look at the top 4 cards of your Draw Pile. Choose 1 to add to your Hand and discard the rest.",
+    "keywords": [
+      "Draw",
+      "Discard"
+    ]
+  },
+  {
+    "id": "CARD.KI_HOP_FOOL",
+    "name": "Ki Hop",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 7 damage. If the enemy is Impaled, draw 2 cards.",
+    "description_upgraded": "Deal 8 damage. If the enemy is Impaled, draw 3 cards.",
+    "keywords": [
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.KI_REST_FOOL",
+    "name": "Ki Rest",
+    "character": "Fool",
+    "cost": "2",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "Next turn, gain 4 Energy. If you have a Wah Melody or Cho Melody, Retain your Hand this turn.",
+    "description_upgraded": "Next turn, gain 5 Energy. If you have a Wah Melody or Cho Melody, Retain your Hand this turn.",
+    "keywords": [
+      "Retain"
+    ]
+  },
+  {
+    "id": "CARD.KI_VERSE_FOOL",
+    "name": "Ki Verse",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Rare",
+    "description": "The next \u201cWah\u201d or \u201cCho\u201d card you play this turn is played an additional time.",
+    "description_upgraded": "The next 2 \u201cWah\u201d or \u201cCho\u201d cards you play this turn are played an additional time.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.KI_WHIP_FOOL",
+    "name": "Ki Whip",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 5 damage. Next turn, gain 2 Energy.",
+    "description_upgraded": "Deal 6 damage. Next turn, gain 3 Energy.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.LOCKED_IN_FOOL",
+    "name": "Locked In",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Put a card that can Shoot from your Draw Pile into your Hand.",
+    "description_upgraded": "Put a card that can Shoot from your Draw Pile into your Hand.",
+    "keywords": [
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.LOST_LUTE_FOOL",
+    "name": "Lost Lute",
+    "character": "Fool",
+    "cost": "3",
+    "type": "Power",
+    "rarity": "",
+    "description": "Whenever you gain a Melody, play the top card of your Draw Pile.",
+    "description_upgraded": "Whenever you gain a Melody, play the top card of your Draw Pile.",
+    "keywords": [
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.LULLABY_FOOL",
+    "name": "Lullaby",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Power",
+    "rarity": "Rare",
+    "description": "When you gain every Melody, gain 12 Block.",
+    "description_upgraded": "When you gain every Melody, gain 16 Block.",
+    "keywords": [
+      "Block"
+    ]
+  },
+  {
+    "id": "CARD.MELODIC_SHOT_FOOL",
+    "name": "Melodic Shot",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "Rare",
+    "description": "Shoot an Arrow to deal 12 damage. Hits an additional time for each Melody you have.",
+    "description_upgraded": "Shoot an Arrow to deal 14 damage. Hits an additional time for each Melody you have.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.MOTIF_FOOL",
+    "name": "Motif",
+    "character": "Fool",
+    "cost": "2",
+    "type": "Power",
+    "rarity": "Rare",
+    "description": "Whenever you gain a Melody, draw 1 card.",
+    "description_upgraded": "Whenever you gain a Melody, draw 1 card.",
+    "keywords": [
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.MOURNING_BLOW_FOOL",
+    "name": "Mourning Blow",
+    "character": "Fool",
+    "cost": "0",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 10 damage. Transform this into Sadness and return it to your Hand.",
+    "description_upgraded": "Deal 15 damage. Transform this into Sadness and return it to your Hand.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.MYTHIC_FORM_FOOL",
+    "name": "Mythic Form",
+    "character": "Fool",
+    "cost": "3",
+    "type": "Power",
+    "rarity": "Rare",
+    "description": "Ethereal. At the start of your turn, add a random Tarot card into your Hand.",
+    "description_upgraded": "At the start of your turn, add a random Tarot card into your Hand.",
+    "keywords": [
+      "Ethereal"
+    ]
+  },
+  {
+    "id": "CARD.NAIL_FOOL",
+    "name": "Nail",
+    "character": "Fool",
+    "cost": "2",
+    "type": "Attack",
+    "rarity": "",
+    "description": "If the enemy is Impaled, Deal 20 damage and apply 2 Weak and Vulnerable.",
+    "description_upgraded": "If the enemy is Impaled, Deal 25 damage and apply 3 Weak and Vulnerable.",
+    "keywords": [
+      "Vulnerable",
+      "Weak"
+    ]
+  },
+  {
+    "id": "CARD.NOCK_FOOL",
+    "name": "Nock",
+    "character": "Fool",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Gain 5 Aim.",
+    "description_upgraded": "Gain 7 Aim.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.OPTIMISM_FOOL",
+    "name": "Optimism",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Rare",
+    "description": "Exhaust ALL Sadness in your Hand. Draw 1 card for each card Exhausted. Exhaust.",
+    "description_upgraded": "Exhaust ALL Sadness in your Hand. Draw 1 card for each card Exhausted.",
+    "keywords": [
+      "Exhaust",
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.PUNCH_OF_JOY_FOOL",
+    "name": "Punch of Joy",
+    "character": "Fool",
+    "cost": "2",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "description": "Deal 14 damage. Transform 1 random Sadness in your Hand into Joy.",
+    "description_upgraded": "Deal 16 damage. Transform 2 random Sadness in your Hand into Joy.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.QUICK_SHOT_FOOL",
+    "name": "Quick Shot",
+    "character": "Fool",
+    "cost": "0",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Shoot an Arrow to deal 10 damage.",
+    "description_upgraded": "Shoot an Arrow to deal 13 damage.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.QUIETUS_FOOL",
+    "name": "Quietus",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Rare",
+    "description": "This turn, your next Shot deals double damage. Exhaust.",
+    "description_upgraded": "This turn, your next Shot deals triple damage. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.QUIVER_FOOL",
+    "name": "Quiver",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "description": "Gain 1 additional Arrow.",
+    "description_upgraded": "Innate. Gain 1 additional Arrow.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.RAIN_SHOT_FOOL",
+    "name": "Rain Shot",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Shoot an Arrow to deal 12 damage. Damage ALL other enemies equal to the damage dealt.",
+    "description_upgraded": "Shoot an Arrow to deal 15 damage. Damage ALL other enemies equal to the damage dealt.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.RECALL_FOOL",
+    "name": "Recall",
+    "character": "Fool",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Common",
+    "description": "Retain. If the enemy is Impaled, Dislodge. Exhaust.",
+    "description_upgraded": "Retain. If the enemy is Impaled, Dislodge.",
+    "keywords": [
+      "Exhaust",
+      "Retain"
+    ]
+  },
+  {
+    "id": "CARD.REPEAT_SHOT_FOOL",
+    "name": "Repeat Shot",
+    "character": "Fool",
+    "cost": "X",
+    "type": "Attack",
+    "rarity": "Rare",
+    "description": "Shoot an Arrow to deal 13 damage X times.",
+    "description_upgraded": "Shoot an Arrow to deal 16 damage X times.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.RHYTHM_STRIKE_FOOL",
+    "name": "Rhythm Strike",
+    "character": "Fool",
+    "cost": "0",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 4 damage. Hits an additional time for each Melody you have.",
+    "description_upgraded": "Deal 5 damage. Hits an additional time for each Melody you have.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.RUMMAGE_FOOL",
+    "name": "Rummage",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Draw 3 cards. Add a Sadness into your Hand.",
+    "description_upgraded": "Draw 4 cards. Add a Sadness into your Hand.",
+    "keywords": [
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.SELF_DEPRECATE_FOOL",
+    "name": "Self Deprecate",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Rare",
+    "description": "Add a Sadness to your Hand. Add 1 Joy to all allies' Hands.",
+    "description_upgraded": "Add a Sadness to your Hand. Add 2 Joy to all allies' Hands.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.SERRATED_ARROWS_FOOL",
+    "name": "Serrated Arrows",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "description": "Impaled enemies take 50% more damage from your Attacks.",
+    "description_upgraded": "Impaled enemies take 75% more damage from your Attacks.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.SHOW_OFF_FOOL",
+    "name": "Show Off",
+    "character": "Fool",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Rare",
+    "description": "Gain 5 Aim. If a non-minion enemy dies this turn, permanently increase this card's Aim by 2. Exhaust.",
+    "description_upgraded": "Gain 5 Aim. If a non-minion enemy dies this turn, permanently increase this card's Aim by 3. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.SIMPLETON_FOOL",
+    "name": "Simpleton",
+    "character": "Fool",
+    "cost": "2",
+    "type": "Power",
+    "rarity": "Rare",
+    "description": "At the end of your turn, play the least expensive card in your Hand.",
+    "description_upgraded": "At the end of your turn, play the 2 least expensive cards in your Hand.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.SKY_SHOT_FOOL",
+    "name": "Sky Shot",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Innate. Shoot an Arrow to deal 30 damage. Exhaust.",
+    "description_upgraded": "Innate. Shoot an Arrow to deal 40 damage. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Innate"
+    ]
+  },
+  {
+    "id": "CARD.SONG_PATH_FOOL",
+    "name": "Song Path",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "description": "Whenever you gain a Cho Melody, gain 4 Block.",
+    "description_upgraded": "Whenever you gain a Cho Melody, gain 6 Block.",
+    "keywords": [
+      "Block"
+    ]
+  },
+  {
+    "id": "CARD.SORROWFUL_STRIKE_FOOL",
+    "name": "Sorrowful Strike",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "Common",
+    "description": "Deal 13 damage. Add 1 Sadness into your Hand.",
+    "description_upgraded": "Deal 17 damage. Add 1 Sadness into your Hand.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.STEADY_CADENCE_FOOL",
+    "name": "Steady Cadence",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 10 damage. Draw 1 card for each Melody you have.",
+    "description_upgraded": "Deal 13 damage. Draw 1 card for each Melody you have.",
+    "keywords": [
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.STRIKE_FOOL_FOOL",
+    "name": "Strike",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 6 damage.",
+    "description_upgraded": "Deal 9 damage.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.TIMBER_FOOL",
+    "name": "Timber",
+    "character": "Fool",
+    "cost": "3",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 20 damage. If this kills an enemy, deal 30 damage to ALL enemies.",
+    "description_upgraded": "Deal 25 damage. If this kills an enemy, deal 35 damage to ALL enemies.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.TRICK_SHOT_FOOL",
+    "name": "Trick Shot",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "description": "Shoot an Arrow to deal 12 damage and draw 2 cards.",
+    "description_upgraded": "Shoot an Arrow to deal 14 damage and draw 3 cards.",
+    "keywords": [
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.TUNE_FOOL",
+    "name": "Tune",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "description": "Whenever you gain a Ki Melody, Upgrade a random card in your Hand.",
+    "description_upgraded": "Whenever you gain a Ki Melody, Upgrade 2 random cards in your Hand.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.RAPID_SHOT_FOOL",
+    "name": "Twin Shot",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "Common",
+    "description": "Shoot an Arrow to deal 7 damage twice.",
+    "description_upgraded": "Shoot an Arrow to deal 10 damage twice.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.UPROOT_FOOL",
+    "name": "Uproot",
+    "character": "Fool",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "If the enemy is Impaled, Dislodge and apply 3 Vulnerable.",
+    "description_upgraded": "If the enemy is Impaled, Dislodge and apply 4 Vulnerable.",
+    "keywords": [
+      "Vulnerable"
+    ]
+  },
+  {
+    "id": "CARD.VIOLENT_CHORD_FOOL",
+    "name": "Violent Chord",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "description": "Whenever you gain a Wah Melody, deal 7 damage to ALL enemies.",
+    "description_upgraded": "Whenever you gain a Wah Melody, deal 9 damage to ALL enemies.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.VITRIOL_FOOL",
+    "name": "Vitriol",
+    "character": "Fool",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "Apply 2 Weak. Add 2 Sadness into your Hand.",
+    "description_upgraded": "Apply 3 Weak. Add 2 Sadness into your Hand.",
+    "keywords": [
+      "Weak"
+    ]
+  },
+  {
+    "id": "CARD.WAH_BLAST_FOOL",
+    "name": "Wah Blast",
+    "character": "Fool",
+    "cost": "2",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 14 damage to ALL enemies. If you have a Cho Melody or Ki Melody, hits twice.",
+    "description_upgraded": "Deal 18 damage to ALL enemies. If you have a Cho Melody or Ki Melody, hits twice.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.WAH_CHO_FOOL",
+    "name": "Wah Cho",
+    "character": "Fool",
+    "cost": "0",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Gain 3 Block. Deal 3 damage.",
+    "description_upgraded": "Gain 5 Block. Deal 5 damage.",
+    "keywords": [
+      "Block"
+    ]
+  },
+  {
+    "id": "CARD.WAH_CHO_KI_FOOL",
+    "name": "Wah Cho Ki",
+    "character": "Fool",
+    "cost": "2",
+    "type": "Attack",
+    "rarity": "Rare",
+    "description": "Deal 8 damage. Gain 8 Block. Draw 1 card.",
+    "description_upgraded": "Deal 10 damage. Gain 10 Block. Draw 2 cards.",
+    "keywords": [
+      "Block",
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.WAH_HAMMER_FOOL",
+    "name": "Wah Hammer",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "Common",
+    "description": "Deal 9 damage. Deals double damage to Impaled enemies.",
+    "description_upgraded": "Deal 11 damage. Deals double damage to Impaled enemies.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.WAH_KI_FOOL",
+    "name": "Wah Ki",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "description": "Deal 3 damage 2 times. Put a card from your Discard Pile on top of your Draw Pile.",
+    "description_upgraded": "Deal 4 damage 2 times. Put a card from your Discard Pile on top of your Draw Pile.",
+    "keywords": [
+      "Draw",
+      "Discard"
+    ]
+  },
+  {
+    "id": "CARD.WAH_SWEEP_FOOL",
+    "name": "Wah Sweep",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 8 damage to ALL enemies.",
+    "description_upgraded": "Deal 11 damage to ALL enemies.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.WAH_SYMPHONY_FOOL",
+    "name": "Wah Symphony",
+    "character": "Fool",
+    "cost": "2",
+    "type": "Attack",
+    "rarity": "Rare",
+    "description": "Deal 6 damage to ALL enemies. Deals 4 additional damage for ALL your cards containing \u201cCho\u201d or \u201cKi\u201d.",
+    "description_upgraded": "Deal 6 damage to ALL enemies. Deals 6 additional damage for ALL your cards containing \u201cCho\u201d or \u201cKi\u201d.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.WAH_TOUCH_FOOL",
+    "name": "Wah Touch",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 6 damage. Apply 1 Vulnerable.",
+    "description_upgraded": "Deal 8 damage. Apply 2 Vulnerable.",
+    "keywords": [
+      "Vulnerable"
+    ]
+  },
+  {
+    "id": "CARD.WHISTLING_ARROWS_FOOL",
+    "name": "Whistling Arrows",
+    "character": "Fool",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Gain 3 Block. Whenever you Shoot an Arrow, return this to your Hand from the Discard Pile.",
+    "description_upgraded": "Gain 4 Block. Whenever you Shoot an Arrow, return this to your Hand from the Discard Pile.",
+    "keywords": [
+      "Block",
+      "Discard"
+    ]
+  },
+  {
+    "id": "CARD.WREST_FOOL",
+    "name": "Wrest",
+    "character": "Fool",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "If the enemy is Impaled, Dislodge and draw 2 cards.",
+    "description_upgraded": "If the enemy is Impaled, Dislodge and draw 3 cards.",
+    "keywords": [
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.YAH_FOOL",
+    "name": "Yah!",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Power",
+    "rarity": "",
+    "description": "The first time you Dislodge an Arrow each turn, gain 1 Energy.",
+    "description_upgraded": "The first time you Dislodge an Arrow each turn, gain 2 Energy.",
+    "keywords": []
+  },
+  {
+    "id": "CARD.YOGA_FOOL",
+    "name": "Yoga",
+    "character": "Fool",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "",
+    "description": "ALL players gain 6 Stretch.",
+    "description_upgraded": "ALL players gain 8 Stretch.",
+    "keywords": []
   },
   {
     "id": "CARD.AGGRESSION",
@@ -4085,7 +5107,7 @@
     "character": "Ironclad",
     "cost": "2",
     "type": "Attack",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Deal 8 damage. Apply 2 Vulnerable.",
     "description_upgraded": "Deal 10 damage. Apply 3 Vulnerable.",
     "keywords": [
@@ -4112,6 +5134,25 @@
     ],
     "star_cost": "",
     "mp_only": false,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
+    "id": "CARD.BLAZE",
+    "name": "Blaze",
+    "character": "Ironclad",
+    "cost": "2",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "Give another player 5 Strength.",
+    "description_upgraded": "Give another player 7 Strength.",
+    "keywords": [
+      "Strength"
+    ],
+    "star_cost": "",
+    "mp_only": true,
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
     "cost_upgraded": "",
@@ -4311,8 +5352,8 @@
     "cost": "2",
     "type": "Attack",
     "rarity": "Common",
-    "description": "Deal 18 damage. Exhaust a random card in your Hand.",
-    "description_upgraded": "Deal 24 damage. Exhaust a random card in your Hand.",
+    "description": "Deal 18 damage. Exhaust 1 card at random.",
+    "description_upgraded": "Deal 24 damage. Exhaust 1 card at random.",
     "keywords": [
       "Exhaust"
     ],
@@ -4368,11 +5409,11 @@
     "cost": "3",
     "type": "Power",
     "rarity": "Ancient",
-    "description": "Skills cost 0 Energy. Whenever you play a Skill, Exhaust it.",
+    "description": "Skills cost 0 1 Energy. Whenever you play a Skill, Exhaust it.",
     "keywords": [
       "Exhaust"
     ],
-    "description_upgraded": "Skills cost 0 Energy. Whenever you play a Skill, Exhaust it.",
+    "description_upgraded": "Skills cost 0 1 Energy. Whenever you play a Skill, Exhaust it.",
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
     "star_cost": "",
@@ -4445,12 +5486,12 @@
     "character": "Ironclad",
     "cost": "1",
     "type": "Skill",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Gain 5 Block.",
     "keywords": [
       "Block"
     ],
-    "description_upgraded": ""
+    "description_upgraded": "Gain 8 Block."
   },
   {
     "id": "CARD.DEMON_FORM",
@@ -4540,8 +5581,8 @@
     "cost": "1",
     "type": "Skill",
     "rarity": "Uncommon",
-    "description": "Draw 2 cards. When this card is Exhausted, gain 2 Energy",
-    "description_upgraded": "Draw 2 cards. When this card is Exhausted, gain 3 Energy",
+    "description": "Draw 2 cards. When this card is Exhausted, gain 2 Energy.",
+    "description_upgraded": "Draw 2 cards. When this card is Exhausted, gain 3 Energy.",
     "keywords": [
       "Exhaust",
       "Draw"
@@ -4581,9 +5622,11 @@
     "cost": "3",
     "type": "Skill",
     "rarity": "Uncommon",
-    "description": "Gain 15 Block. Gains 5 additional Block for each Strength you have.",
-    "description_upgraded": "Gain 16 Block. Gains 8 additional Block for each Strength you have.",
-    "keywords": [],
+    "description": "Gain 15 Block. Attacks in your Hand cost 1 less 1 Energy until played.",
+    "description_upgraded": "Gain 20 Block. Attacks in your Hand cost 1 less 1 Energy until played.",
+    "keywords": [
+      "Block"
+    ],
     "last_changed": "v0.109.0",
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
@@ -4695,8 +5738,8 @@
     "cost": "1",
     "type": "Skill",
     "rarity": "Uncommon",
-    "description": "Gain 3 Energy. Exhaust.",
-    "description_upgraded": "Gain 4 Energy. Exhaust.",
+    "description": "If you Exhausted a card this turn, gain 3 Energy. Exhaust.",
+    "description_upgraded": "If you Exhausted a card this turn, gain 4 Energy. Exhaust.",
     "keywords": [
       "Exhaust"
     ],
@@ -4773,8 +5816,8 @@
     "cost": "2",
     "type": "Power",
     "rarity": "Rare",
-    "description": "Whenever you draw a card containing “Strike”, it is played against a random enemy.",
-    "description_upgraded": "Whenever you draw a card containing “Strike”, it is played against a random enemy.",
+    "description": "Whenever you draw a card containing \u201cStrike\u201d, it is played against a random enemy.",
+    "description_upgraded": "Whenever you draw a card containing \u201cStrike\u201d, it is played against a random enemy.",
     "keywords": [
       "Draw"
     ],
@@ -4922,8 +5965,8 @@
     "cost": "2",
     "type": "Power",
     "rarity": "Rare",
-    "description": "Whenever you gain Block, deal 5 damage to a random enemy.",
-    "description_upgraded": "Whenever you gain Block, deal 7 damage to a random enemy.",
+    "description": "Whenever you gain Block, deal 6 damage to a random enemy.",
+    "description_upgraded": "Whenever you gain Block, deal 8 damage to a random enemy.",
     "keywords": [
       "Block"
     ],
@@ -4967,6 +6010,26 @@
     "fetched_at": "2026-09-15",
     "star_cost": "",
     "mp_only": false,
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
+    "id": "CARD.MIDNIGHT",
+    "name": "Midnight",
+    "character": "Ironclad",
+    "cost": "12",
+    "type": "Attack",
+    "rarity": "Rare",
+    "description": "Deal 60 damage. Costs 1 less 1 Energy for each card Exhausted this combat by ANYONE.",
+    "description_upgraded": "Deal 72 damage. Costs 1 less 1 Energy for each card Exhausted this combat by ANYONE.",
+    "keywords": [
+      "Exhaust"
+    ],
+    "last_changed": "v0.109.0",
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "",
+    "mp_only": true,
     "cost_upgraded": "",
     "no_upgrade": false
   },
@@ -5039,12 +6102,31 @@
     "type": "Skill",
     "rarity": "Rare",
     "description": "This turn, your next Attack is played an extra time.",
-    "description_upgraded": "This turn, your next 2 Attacks are played an extra time.",
+    "description_upgraded": "This turn, your next Attack is played an extra time.",
     "keywords": [],
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
     "star_cost": "",
     "mp_only": false,
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
+    "id": "CARD.OUTRAGE",
+    "name": "Outrage",
+    "character": "Ironclad",
+    "cost": "0",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "description": "Deal 9 damage. Add a copy of this card into EVERYONE'S Discard Pile.",
+    "description_upgraded": "Deal 13 damage. Add a copy of this card into EVERYONE'S Discard Pile.",
+    "keywords": [
+      "Discard"
+    ],
+    "star_cost": "",
+    "mp_only": true,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
     "cost_upgraded": "",
     "no_upgrade": false
   },
@@ -5074,8 +6156,8 @@
     "cost": "2",
     "type": "Attack",
     "rarity": "Common",
-    "description": "Deal 6 damage. Deals 2 additional damage for ALL your cards containing “Strike”.",
-    "description_upgraded": "Deal 6 damage. Deals 3 additional damage for ALL your cards containing “Strike”.",
+    "description": "Deal 6 damage. Deals 2 additional damage for ALL your cards containing \u201cStrike\u201d.",
+    "description_upgraded": "Deal 6 damage. Deals 3 additional damage for ALL your cards containing \u201cStrike\u201d.",
     "keywords": [],
     "star_cost": "",
     "mp_only": false,
@@ -5364,10 +6446,10 @@
     "character": "Ironclad",
     "cost": "1",
     "type": "Attack",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Deal 6 damage.",
     "keywords": [],
-    "description_upgraded": ""
+    "description_upgraded": "Deal 9 damage."
   },
   {
     "id": "CARD.SWORD_BOOMERANG",
@@ -5393,8 +6475,8 @@
     "cost": "1",
     "type": "Power",
     "rarity": "Rare",
-    "description": "Take 50% additional damage from enemies. Allies take 50% less damage from enemies.",
-    "description_upgraded": "Take 50% additional damage from enemies. Allies take 50% less damage from enemies.",
+    "description": "Take 50% more damage from enemies. Allies take 50% less damage from enemies.",
+    "description_upgraded": "Take 50% more damage from enemies. Allies take 50% less damage from enemies.",
     "keywords": [],
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
@@ -5562,8 +6644,8 @@
     "cost": "2",
     "type": "Attack",
     "rarity": "Uncommon",
-    "description": "Deal 14 damage. The next Attack you play costs 0 Energy.",
-    "description_upgraded": "Deal 20 damage. The next Attack you play costs 0 Energy.",
+    "description": "Deal 14 damage. The next Attack you play costs 0 1 Energy.",
+    "description_upgraded": "Deal 20 damage. The next Attack you play costs 0 1 Energy.",
     "keywords": [],
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
@@ -5691,7 +6773,7 @@
     "character": "Necrobinder",
     "cost": "1",
     "type": "Skill",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Summon 5.",
     "description_upgraded": "Summon 7.",
     "keywords": [
@@ -5758,6 +6840,25 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.CACOPHONY",
+    "name": "Cacophony",
+    "character": "Necrobinder",
+    "cost": "2",
+    "type": "Power",
+    "rarity": "Rare",
+    "description": "Every 33 cards drawn by ALL players, deal 66 damage to a random enemy.",
+    "description_upgraded": "Every 33 cards drawn by ALL players, deal 99 damage to a random enemy.",
+    "keywords": [
+      "Draw"
+    ],
+    "star_cost": "",
+    "mp_only": true,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.CALCIFY",
     "name": "Calcify",
     "character": "Necrobinder",
@@ -5800,8 +6901,8 @@
     "cost": "1",
     "type": "Skill",
     "rarity": "Uncommon",
-    "description": "Enemy loses 3 HP. Add 3 Soul into your Draw Pile.",
-    "description_upgraded": "Enemy loses 4 HP. Add 4 Soul into your Draw Pile.",
+    "description": "Enemy loses 3 HP. Add 3 Souls into your Draw Pile.",
+    "description_upgraded": "Enemy loses 4 HP. Add 4 Souls into your Draw Pile.",
     "keywords": [
       "Draw",
       "Soul"
@@ -5953,12 +7054,12 @@
     "character": "Necrobinder",
     "cost": "1",
     "type": "Skill",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Gain 5 Block.",
     "keywords": [
       "Block"
     ],
-    "description_upgraded": ""
+    "description_upgraded": "Gain 8 Block."
   },
   {
     "id": "CARD.DEFILE",
@@ -6066,8 +7167,8 @@
     "cost": "X",
     "type": "Skill",
     "rarity": "Uncommon",
-    "description": "Summon 3 X times. Add X Soul into your Draw Pile. Exhaust.",
-    "description_upgraded": "Summon 4 X times. Add X Soul+ into your Draw Pile. Exhaust.",
+    "description": "Summon 3 X times. Add X Souls into your Draw Pile. Exhaust.",
+    "description_upgraded": "Summon 4 X times. Add X Souls+ into your Draw Pile. Exhaust.",
     "keywords": [
       "Exhaust",
       "Draw",
@@ -6243,9 +7344,9 @@
     "cost": "2",
     "type": "Attack",
     "rarity": "Common",
-    "description": "Osty deals 12 damage. This card costs 0 Energy if Osty has attacked this turn.",
+    "description": "Osty deals 12 damage. This card costs 0 1 Energy if Osty has attacked this turn.",
     "keywords": [],
-    "description_upgraded": "Osty deals 16 damage. This card costs 0 Energy if Osty has attacked this turn.",
+    "description_upgraded": "Osty deals 16 damage. This card costs 0 1 Energy if Osty has attacked this turn.",
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
     "star_cost": "",
@@ -6296,8 +7397,8 @@
     "cost": "1",
     "type": "Skill",
     "rarity": "Rare",
-    "description": "ALL players add 3 Soul into their Draw Pile. Exhaust.",
-    "description_upgraded": "ALL players add 4 Soul into their Draw Pile. Exhaust.",
+    "description": "ALL players add 3 Souls into their Draw Pile. Exhaust.",
+    "description_upgraded": "ALL players add 4 Souls into their Draw Pile. Exhaust.",
     "keywords": [
       "Exhaust",
       "Draw",
@@ -7068,6 +8169,26 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.SOULBOUND",
+    "name": "Soulbound",
+    "character": "Necrobinder",
+    "cost": "1",
+    "type": "Power",
+    "rarity": "Uncommon",
+    "description": "Choose an ally. Whenever you create a Soul, add a Soul to their Draw Pile.",
+    "description_upgraded": "Innate. Choose an ally. Whenever you create a Soul, add a Soul to their Draw Pile.",
+    "keywords": [
+      "Draw",
+      "Soul"
+    ],
+    "star_cost": "",
+    "mp_only": true,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.SOW",
     "name": "Sow",
     "character": "Necrobinder",
@@ -7149,10 +8270,10 @@
     "character": "Necrobinder",
     "cost": "1",
     "type": "Attack",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Deal 6 damage.",
     "keywords": [],
-    "description_upgraded": ""
+    "description_upgraded": "Deal 9 damage."
   },
   {
     "id": "CARD.THE_SCYTHE",
@@ -7191,6 +8312,25 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.TRANSFIGURE",
+    "name": "Transfigure",
+    "character": "Necrobinder",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Rare",
+    "description": "Add Replay to a card in your Hand. It costs an extra 1 Energy. Exhaust.",
+    "description_upgraded": "Add Replay to a card in your Hand. It costs an extra 1 Energy.",
+    "keywords": [
+      "Exhaust"
+    ],
+    "star_cost": "",
+    "mp_only": false,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.UNDEATH",
     "name": "Undeath",
     "character": "Necrobinder",
@@ -7211,15 +8351,53 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.UNDERWORLD",
+    "name": "Underworld",
+    "character": "Necrobinder",
+    "cost": "2",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "Whenever other players deal attack damage this turn, apply that much Doom. Exhaust.",
+    "description_upgraded": "Whenever other players deal attack damage this turn, apply that much Doom.",
+    "keywords": [
+      "Exhaust"
+    ],
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "",
+    "mp_only": true,
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.UNLEASH",
     "name": "Unleash",
     "character": "Necrobinder",
     "cost": "1",
     "type": "Attack",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Osty deals 6 damage. Deals additional damage equal to Osty's current HP.",
     "description_upgraded": "Osty deals 9 damage. Deals additional damage equal to Osty's current HP.",
     "keywords": [],
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "",
+    "mp_only": false,
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
+    "id": "CARD.VEILPIERCER",
+    "name": "Veilpiercer",
+    "character": "Necrobinder",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "description": "Deal 10 damage. The next Ethereal card you play costs 0 1 Energy.",
+    "description_upgraded": "Deal 13 damage. The next Ethereal card you play costs 0 1 Energy.",
+    "keywords": [
+      "Ethereal"
+    ],
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
     "star_cost": "",
@@ -7252,10 +8430,29 @@
     "character": "Quest",
     "cost": "Unplayable",
     "type": "Quest",
-    "rarity": "Quest",
+    "rarity": "Special",
     "description": "Unplayable. Can be hatched at a Rest Site.",
     "description_upgraded": "Unplayable. Can be hatched at a Rest Site.",
     "keywords": [],
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "",
+    "mp_only": false,
+    "cost_upgraded": "",
+    "no_upgrade": true
+  },
+  {
+    "id": "CARD.DOWSING_QUEST",
+    "name": "Dowsing",
+    "character": "Quest",
+    "cost": "Unplayable",
+    "type": "Quest",
+    "rarity": "Quest",
+    "description": "Unplayable. After entering 4 more ? rooms, transforms into an Abundance.",
+    "description_upgraded": "Unplayable. After entering 5 more ? rooms, transforms into Abundance.",
+    "keywords": [],
+    "introduced": "v0.109.0",
+    "branch": "beta",
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
     "star_cost": "",
@@ -7269,7 +8466,7 @@
     "character": "Quest",
     "cost": "Unplayable",
     "type": "Quest",
-    "rarity": "Quest",
+    "rarity": "Special",
     "description": "Unplayable. Unlocks a special event in the next Act.",
     "description_upgraded": "Unplayable. Unlocks a special event in the next Act.",
     "keywords": [],
@@ -7286,7 +8483,7 @@
     "character": "Quest",
     "cost": "Unplayable",
     "type": "Quest",
-    "rarity": "Quest",
+    "rarity": "Special",
     "description": "Unplayable. Marks a site of 600 extra Gold in the next Act.",
     "description_upgraded": "Unplayable. Marks a site of 600 extra Gold in the next Act.",
     "keywords": [],
@@ -7485,11 +8682,11 @@
     "cost": "1",
     "type": "Skill",
     "rarity": "Uncommon",
-    "description": "Choose 2 cards in your Draw Pile to Transform into Minion Dive Bomb.",
+    "description": "Choose 2 cards in your Draw Pile to Transform into Minion Dive Bombs.",
     "keywords": [
       "Draw"
     ],
-    "description_upgraded": "Choose 2 cards in your Draw Pile to Transform into Minion Dive Bomb+.",
+    "description_upgraded": "Choose 2 cards in your Draw Pile to Transform into Minion Dive Bombs+.",
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
     "star_cost": "",
@@ -7521,8 +8718,8 @@
     "cost": "1",
     "type": "Power",
     "rarity": "Uncommon",
-    "description": "Whenever you spend 1 Star , gain 2 Block for each 1 Star spent.",
-    "description_upgraded": "Whenever you spend 1 Star , gain 3 Block for each 1 Star spent.",
+    "description": "Whenever you spend 1 Star, gain 2 Block for each 1 Star spent.",
+    "description_upgraded": "Whenever you spend 1 Star, gain 3 Block for each 1 Star spent.",
     "keywords": [
       "Block"
     ],
@@ -7602,6 +8799,26 @@
     "keywords": [],
     "star_cost": "",
     "mp_only": false,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
+    "id": "CARD.CONSTELLATION",
+    "name": "Constellation",
+    "character": "Regent",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "Another player draws 1 card, gains 1 Energy, and gains 9 Block.",
+    "description_upgraded": "Another player draws 1 card, gains 1 Energy, and gains 12 Block.",
+    "keywords": [
+      "Block",
+      "Draw"
+    ],
+    "star_cost": "2",
+    "mp_only": true,
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
     "cost_upgraded": "",
@@ -7726,12 +8943,12 @@
     "character": "Regent",
     "cost": "1",
     "type": "Skill",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Gain 5 Block.",
     "keywords": [
       "Block"
     ],
-    "description_upgraded": ""
+    "description_upgraded": "Gain 8 Block."
   },
   {
     "id": "CARD.DEVASTATE",
@@ -7776,7 +8993,7 @@
     "character": "Regent",
     "cost": "0",
     "type": "Attack",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Deal 8 damage. Apply 1 Weak. Apply 1 Vulnerable.",
     "description_upgraded": "Deal 12 damage. Apply 1 Weak. Apply 1 Vulnerable.",
     "keywords": [
@@ -7946,11 +9163,11 @@
     "cost": "1",
     "type": "Skill",
     "rarity": "Common",
-    "description": "Gain 1 Star. Draw 1 card. Next turn, draw 1 card",
+    "description": "Gain 1 Star. Draw 1 card. Next turn, draw 1 card.",
     "keywords": [
       "Draw"
     ],
-    "description_upgraded": "Gain 2 Star. Draw 1 card. Next turn, draw 1 card",
+    "description_upgraded": "Gain 2 Star. Draw 1 card. Next turn, draw 1 card.",
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
     "star_cost": "",
@@ -8042,6 +9259,23 @@
     "mp_only": false,
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
+    "id": "CARD.HIDDEN_CACHE",
+    "name": "Hidden Cache",
+    "character": "Regent",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Common",
+    "description": "Gain 1 Star. Next turn, gain 3 Star.",
+    "keywords": [],
+    "description_upgraded": "Gain 1 Star. Next turn, gain 4 Star.",
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "",
+    "mp_only": false,
     "cost_upgraded": "",
     "no_upgrade": false
   },
@@ -8419,6 +9653,25 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.PLOT",
+    "name": "Plot",
+    "character": "Regent",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "Next turn, ALL players draw 2 cards.",
+    "description_upgraded": "Next turn, ALL players draw 3 cards.",
+    "keywords": [
+      "Draw"
+    ],
+    "star_cost": "",
+    "mp_only": true,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.PROPHESIZE",
     "name": "Prophesize",
     "character": "Regent",
@@ -8524,6 +9777,25 @@
     "mp_only": false,
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
+    "id": "CARD.ROYAL_GAMBLE",
+    "name": "Royal Gamble",
+    "character": "Regent",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "Gain 9 1 Star. Exhaust.",
+    "description_upgraded": "Retain. Gain 9 1 Star. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ],
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "5",
+    "mp_only": false,
     "cost_upgraded": "",
     "no_upgrade": false
   },
@@ -8673,10 +9945,10 @@
     "character": "Regent",
     "cost": "1",
     "type": "Attack",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Deal 6 damage.",
     "keywords": [],
-    "description_upgraded": ""
+    "description_upgraded": "Deal 9 damage."
   },
   {
     "id": "CARD.SUMMON_FORTH",
@@ -8685,8 +9957,8 @@
     "cost": "1",
     "type": "Skill",
     "rarity": "Uncommon",
-    "description": "Forge 8. Put Sovereign Blade into your Hand from anywhere.",
-    "description_upgraded": "Forge 11. Put Sovereign Blade into your Hand from anywhere.",
+    "description": "Put Sovereign Blade into your Hand from anywhere. Forge 8.",
+    "description_upgraded": "Put Sovereign Blade into your Hand from anywhere. Forge 11.",
     "keywords": [],
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
@@ -8781,6 +10053,27 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.TUTOR",
+    "name": "Tutor",
+    "character": "Regent",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Rare",
+    "description": "Another player chooses a card in their Draw Pile to add into their Hand.",
+    "description_upgraded": "Another player chooses a card in their Draw Pile to add into their Hand.",
+    "keywords": [
+      "Draw"
+    ],
+    "introduced": "v0.109.0",
+    "branch": "beta",
+    "mp_only": true,
+    "star_cost": "",
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "cost_upgraded": "0",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.TYRANNY",
     "name": "Tyranny",
     "character": "Regent",
@@ -8806,7 +10099,7 @@
     "character": "Regent",
     "cost": "1",
     "type": "Skill",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Gain 2 Star.",
     "keywords": [],
     "description_upgraded": "Gain 3 Star.",
@@ -8900,8 +10193,8 @@
     "cost": "1",
     "type": "Power",
     "rarity": "Uncommon",
-    "description": "Shiv deal 4 additional damage.",
-    "description_upgraded": "Shiv deal 6 additional damage.",
+    "description": "Shivs deal 4 additional damage.",
+    "description_upgraded": "Shivs deal 6 additional damage.",
     "keywords": [
       "Shiv"
     ],
@@ -9058,8 +10351,8 @@
     "cost": "1",
     "type": "Skill",
     "rarity": "Common",
-    "description": "Add 3 Shiv into your Hand. Exhaust.",
-    "description_upgraded": "Add 4 Shiv into your Hand. Exhaust.",
+    "description": "Add 3 Shivs into your Hand. Exhaust.",
+    "description_upgraded": "Add 4 Shivs into your Hand. Exhaust.",
     "keywords": [
       "Exhaust",
       "Shiv"
@@ -9072,14 +10365,34 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.BLADE_SYMPHONY",
+    "name": "Blade Symphony",
+    "character": "Silent",
+    "cost": "2",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "Add 2 Shivs to ALL players' Hands.",
+    "description_upgraded": "Add 2 Shivs to ALL players' Hands.",
+    "keywords": [
+      "Shiv"
+    ],
+    "last_changed": "v0.109.0",
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "",
+    "mp_only": true,
+    "cost_upgraded": "1",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.BLADE_OF_INK",
     "name": "Blade of Ink",
     "character": "Silent",
     "cost": "1",
     "type": "Skill",
     "rarity": "Rare",
-    "description": "Add 2 Inky Shiv into your Hand.",
-    "description_upgraded": "Add 3 Inky Shiv into your Hand.",
+    "description": "Add 2 [purple]Inky[/purple] Shivs into your Hand.",
+    "description_upgraded": "Add 3 [purple]Inky[/purple] Shivs into your Hand.",
     "keywords": [
       "Shiv"
     ],
@@ -9225,6 +10538,26 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.CONCOCT",
+    "name": "Concoct",
+    "character": "Silent",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "Choose another player. Whenever their Attacks deal unblocked damage this turn, they apply 3 Poison.",
+    "description_upgraded": "Choose another player. Whenever their Attacks deal unblocked damage this turn, they apply 4 Poison.",
+    "keywords": [
+      "Block",
+      "Poison"
+    ],
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "",
+    "mp_only": true,
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.CORROSIVE_WAVE",
     "name": "Corrosive Wave",
     "character": "Silent",
@@ -9325,7 +10658,7 @@
     "character": "Silent",
     "cost": "1",
     "type": "Skill",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Gain 5 Block.",
     "description_upgraded": "Gain 8 Block.",
     "keywords": [
@@ -9440,8 +10773,8 @@
     "cost": "1",
     "type": "Skill",
     "rarity": "Uncommon",
-    "description": "Draw 2 cards. They gain Retain this turn.",
-    "description_upgraded": "Draw 3 cards. They gain Retain this turn.",
+    "description": "Draw 2 cards. Retain your Hand this turn.",
+    "description_upgraded": "Draw 3 cards. Retain your Hand this turn.",
     "keywords": [
       "Retain",
       "Draw"
@@ -9477,14 +10810,34 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.FADE",
+    "name": "Fade",
+    "character": "Silent",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "Retain. Another player gains 6 Dexterity this turn.",
+    "description_upgraded": "Retain. Another player gains 9 Dexterity this turn.",
+    "keywords": [
+      "Dexterity",
+      "Retain"
+    ],
+    "star_cost": "",
+    "mp_only": true,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.FAN_OF_KNIVES",
     "name": "Fan of Knives",
     "character": "Silent",
     "cost": "2",
     "type": "Power",
     "rarity": "Rare",
-    "description": "Shiv now hit ALL enemies. Add 4 Shiv into your Hand.",
-    "description_upgraded": "Shiv now hit ALL enemies. Add 5 Shiv into your Hand.",
+    "description": "Shivs now hit ALL enemies. Add 4 Shivs into your Hand.",
+    "description_upgraded": "Shivs now hit ALL enemies. Add 5 Shivs into your Hand.",
     "keywords": [
       "Shiv"
     ],
@@ -9519,8 +10872,8 @@
     "cost": "2",
     "type": "Skill",
     "rarity": "Rare",
-    "description": "The enemy takes double damage from other players this turn.",
-    "description_upgraded": "The enemy takes double damage from other players this turn.",
+    "description": "The enemy takes double attack damage from other players this turn.",
+    "description_upgraded": "The enemy takes double attack damage from other players this turn.",
     "keywords": [],
     "last_changed": "v0.108.0",
     "fetched_from": "slaythespire.wiki.gg",
@@ -9648,8 +11001,8 @@
     "cost": "0",
     "type": "Skill",
     "rarity": "Uncommon",
-    "description": "Discard 2 cards. Add 2 Shiv into your Hand.",
-    "description_upgraded": "Discard 2 cards. Add 2 Shiv+ into your Hand.",
+    "description": "Discard 2 cards. Add 2 Shivs into your Hand.",
+    "description_upgraded": "Discard 2 cards. Add 2 Shivs+ into your Hand.",
     "keywords": [
       "Shiv",
       "Discard"
@@ -9707,8 +11060,8 @@
     "cost": "1",
     "type": "Attack",
     "rarity": "Common",
-    "description": "Deal 3 damage. Add 2 Shiv into your Hand.",
-    "description_upgraded": "Deal 6 damage. Add 2 Shiv into your Hand.",
+    "description": "Deal 3 damage. Add 2 Shivs into your Hand.",
+    "description_upgraded": "Deal 6 damage. Add 2 Shivs into your Hand.",
     "keywords": [
       "Shiv"
     ],
@@ -9781,11 +11134,11 @@
     "id": "CARD.MEMENTO_MORI",
     "name": "Memento Mori",
     "character": "Silent",
-    "cost": "1",
+    "cost": "3",
     "type": "Attack",
     "rarity": "Uncommon",
-    "description": "Deal 9 damage. Deals 4 additional damage for each card discarded this turn.",
-    "description_upgraded": "Deal 11 damage. Deals 5 additional damage for each card discarded this turn.",
+    "description": "Sly. Deal 19 damage to the enemy with the lowest HP.",
+    "description_upgraded": "Sly. Deal 23 damage to the enemy with the lowest HP.",
     "keywords": [
       "Discard"
     ],
@@ -9803,7 +11156,7 @@
     "cost": "1",
     "type": "Skill",
     "rarity": "Uncommon",
-    "description": "Gain Block equal to Poison on ALL enemies. Exhaust",
+    "description": "Gain Block equal to Poison on ALL enemies. Exhaust.",
     "description_upgraded": "Gain Block equal to Poison on ALL enemies.",
     "keywords": [
       "Block",
@@ -9843,7 +11196,7 @@
     "character": "Silent",
     "cost": "0",
     "type": "Attack",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Deal 3 damage. Apply 1 Weak.",
     "description_upgraded": "Deal 4 damage. Apply 2 Weak.",
     "keywords": [
@@ -9921,8 +11274,8 @@
     "cost": "1",
     "type": "Power",
     "rarity": "Uncommon",
-    "description": "Shiv gain Retain. The first Shiv you play each turn deals 9 additional damage.",
-    "description_upgraded": "Shiv gain Retain. The first Shiv you play each turn deals 12 additional damage.",
+    "description": "Shivs gain Retain. The first Shiv you play each turn deals 8 additional damage.",
+    "description_upgraded": "Shivs gain Retain. The first Shiv you play each turn deals 11 additional damage.",
     "keywords": [
       "Retain",
       "Shiv"
@@ -9987,6 +11340,23 @@
     "mp_only": false,
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
+    "id": "CARD.POUNCE",
+    "name": "Pounce",
+    "character": "Silent",
+    "cost": "2",
+    "type": "Attack",
+    "rarity": "Uncommon",
+    "description": "Deal 14 damage. The next Skill you play costs 0 1 Energy.",
+    "description_upgraded": "Deal 20 damage. The next Skill you play costs 0 1 Energy.",
+    "keywords": [],
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "",
+    "mp_only": false,
     "cost_upgraded": "",
     "no_upgrade": false
   },
@@ -10139,6 +11509,23 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.SCARE",
+    "name": "Sidestep",
+    "character": "Silent",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "Next turn, gain 1 Energy.",
+    "description_upgraded": "Next turn, gain 2 Energy.",
+    "keywords": [],
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "",
+    "mp_only": false,
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.SKEWER",
     "name": "Skewer",
     "character": "Silent",
@@ -10218,8 +11605,8 @@
     "cost": "2",
     "type": "Power",
     "rarity": "Uncommon",
-    "description": "Whenever you draw a card during your turn, deal 2 damage to ALL enemies.",
-    "description_upgraded": "Innate. Whenever you draw a card during your turn, deal 2 damage to ALL enemies.",
+    "description": "Whenever you draw a card during your turn, deal 3 damage to ALL enemies.",
+    "description_upgraded": "Innate. Whenever you draw a card during your turn, deal 3 damage to ALL enemies.",
     "keywords": [
       "Draw"
     ],
@@ -10273,7 +11660,7 @@
     "character": "Silent",
     "cost": "1",
     "type": "Attack",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Deal 6 damage.",
     "description_upgraded": "Deal 9 damage.",
     "keywords": [],
@@ -10329,7 +11716,7 @@
     "character": "Silent",
     "cost": "1",
     "type": "Skill",
-    "rarity": "Starter",
+    "rarity": "Basic",
     "description": "Gain 8 Block. Discard 1 card.",
     "description_upgraded": "Gain 11 Block. Discard 1 card.",
     "keywords": [
@@ -10340,6 +11727,23 @@
     "fetched_at": "2026-09-15",
     "star_cost": "",
     "mp_only": false,
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
+    "id": "CARD.TACTICIAN",
+    "name": "Tactician",
+    "character": "Silent",
+    "cost": "3",
+    "type": "Skill",
+    "rarity": "Uncommon",
+    "description": "Sly. Gain 1 Energy.",
+    "description_upgraded": "Sly. Gain 2 Energy.",
+    "keywords": [],
+    "star_cost": "",
+    "mp_only": false,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
     "cost_upgraded": "",
     "no_upgrade": false
   },
@@ -10389,8 +11793,8 @@
     "cost": "2",
     "type": "Power",
     "rarity": "Rare",
-    "description": "Weak enemies take 50% more damage from Attacks.",
-    "description_upgraded": "Weak enemies take 50% more damage from Attacks.",
+    "description": "Weak enemies take 50% more damage from your Attacks.",
+    "description_upgraded": "Weak enemies take 50% more damage from your Attacks.",
     "keywords": [
       "Weak"
     ],
@@ -10427,8 +11831,8 @@
     "cost": "2",
     "type": "Skill",
     "rarity": "Uncommon",
-    "description": "Add 3 Shiv into your Hand. Reduce this card's cost by 1.",
-    "description_upgraded": "Add 4 Shiv into your Hand. Reduce this card's cost by 1.",
+    "description": "Add 3 Shivs into your Hand. Reduce this card's cost by 1.",
+    "description_upgraded": "Add 4 Shivs into your Hand. Reduce this card's cost by 1.",
     "keywords": [
       "Shiv"
     ],
@@ -10485,7 +11889,7 @@
     "character": "Status",
     "cost": "1",
     "type": "Status",
-    "rarity": "Status",
+    "rarity": "Special",
     "description": "At the end of your turn, if this is in your Hand, lose 6 HP.",
     "description_upgraded": "At the end of your turn, if this is in your Hand, lose 6 HP.",
     "keywords": [],
@@ -10502,7 +11906,7 @@
     "character": "Status",
     "cost": "Unplayable",
     "type": "Status",
-    "rarity": "Status",
+    "rarity": "Special",
     "description": "Unplayable. At the end of your turn, if this is in your Hand, take 2 damage.",
     "description_upgraded": "Unplayable. At the end of your turn, if this is in your Hand, take 2 damage.",
     "keywords": [],
@@ -10519,7 +11923,7 @@
     "character": "Status",
     "cost": "Unplayable",
     "type": "Status",
-    "rarity": "Status",
+    "rarity": "Special",
     "description": "Unplayable. Ethereal.",
     "description_upgraded": "Unplayable. Ethereal.",
     "keywords": [
@@ -10538,7 +11942,7 @@
     "character": "Status",
     "cost": "1",
     "type": "Status",
-    "rarity": "Status",
+    "rarity": "Special",
     "description": "Exhaust.",
     "description_upgraded": "Exhaust.",
     "keywords": [
@@ -10557,7 +11961,7 @@
     "character": "Status",
     "cost": "1",
     "type": "Status",
-    "rarity": "Status",
+    "rarity": "Special",
     "description": "Get farther away. Increase Sandpit by 1. Increase the cost of this card by 1.",
     "description_upgraded": "Get farther away. Increase Sandpit by 1. Increase the cost of this card by 1.",
     "keywords": [],
@@ -10574,7 +11978,7 @@
     "character": "Status",
     "cost": "Unplayable",
     "type": "Status",
-    "rarity": "Status",
+    "rarity": "Special",
     "description": "Unplayable. At the end of your turn, if this is in your Hand, take 3 damage.",
     "description_upgraded": "Unplayable. At the end of your turn, if this is in your Hand, take 3 damage.",
     "keywords": [],
@@ -10586,12 +11990,25 @@
     "no_upgrade": true
   },
   {
+    "id": "CARD.SADNESS",
+    "name": "Sadness",
+    "character": "Status",
+    "cost": "-1",
+    "type": "Status",
+    "rarity": "",
+    "description": "Unplayable. Retain.",
+    "description_upgraded": "",
+    "keywords": [
+      "Retain"
+    ]
+  },
+  {
     "id": "CARD.SLIMED",
     "name": "Slimed",
     "character": "Status",
     "cost": "1",
     "type": "Status",
-    "rarity": "Status",
+    "rarity": "Special",
     "description": "Draw 1 card. Exhaust.",
     "description_upgraded": "Draw 1 card. Exhaust.",
     "keywords": [
@@ -10611,7 +12028,7 @@
     "character": "Status",
     "cost": "Unplayable",
     "type": "Status",
-    "rarity": "Status",
+    "rarity": "Special",
     "description": "Unplayable.",
     "description_upgraded": "Unplayable.",
     "keywords": [],
@@ -10628,7 +12045,7 @@
     "character": "Status",
     "cost": "1",
     "type": "Status",
-    "rarity": "Status",
+    "rarity": "Special",
     "description": "At the end of your turn, if this is in your Hand, take 5 damage. Exhaust.",
     "description_upgraded": "At the end of your turn, if this is in your Hand, take 5 damage. Exhaust.",
     "keywords": [
@@ -10642,12 +12059,49 @@
     "no_upgrade": true
   },
   {
+    "id": "CARD.VOID",
+    "name": "Void",
+    "character": "Status",
+    "cost": "Unplayable",
+    "type": "Status",
+    "rarity": "Special",
+    "description": "Unplayable. Ethereal. Whenever you draw this card, lose 1 Energy.",
+    "description_upgraded": "Unplayable. Ethereal. Whenever you draw this card, lose 1 Energy.",
+    "keywords": [
+      "Ethereal",
+      "Draw"
+    ],
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "",
+    "mp_only": false,
+    "cost_upgraded": "",
+    "no_upgrade": true
+  },
+  {
+    "id": "CARD.WITHER",
+    "name": "Wither",
+    "character": "Status",
+    "cost": "Unplayable",
+    "type": "Status",
+    "rarity": "Special",
+    "description": "Unplayable. At the end of your turn, if this is in your Hand, take 3 damage.",
+    "description_upgraded": "Unplayable. At the end of your turn, if this is in your Hand, take 3 damage.",
+    "keywords": [],
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "star_cost": "",
+    "mp_only": false,
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.WOUND",
     "name": "Wound",
     "character": "Status",
     "cost": "Unplayable",
     "type": "Status",
-    "rarity": "Status",
+    "rarity": "Special",
     "description": "Unplayable.",
     "description_upgraded": "Unplayable.",
     "keywords": [],
@@ -10659,13 +12113,39 @@
     "no_upgrade": true
   },
   {
+    "id": "CARD.AMNESIA_TOKEN",
+    "name": "Amnesia",
+    "character": "Token",
+    "cost": "-1",
+    "type": "Status",
+    "rarity": "",
+    "description": "This turn, draw 2 fewer cards and lose 1 Energy.",
+    "description_upgraded": "",
+    "keywords": [
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.DEATH_TOKEN",
+    "name": "Death",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Token",
+    "description": "Apply 66 Doom. Exhaust.",
+    "description_upgraded": "Apply 81 Doom. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
     "id": "CARD.DISINTEGRATION_TOKEN",
     "name": "Disintegration",
     "character": "Token",
     "cost": "Unplayable",
     "type": "Status",
-    "rarity": "Token",
-    "description": "At the end of your turn, take 6/7/8 damage.",
+    "rarity": "Special",
+    "description": "At the end of your turn, take 6 damage.",
     "description_upgraded": "At the end of your turn, take 6/7/8 damage.",
     "keywords": [],
     "fetched_from": "slaythespire.wiki.gg",
@@ -10674,6 +12154,25 @@
     "mp_only": false,
     "cost_upgraded": "",
     "no_upgrade": true
+  },
+  {
+    "id": "CARD.FUEL",
+    "name": "Fuel",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Token",
+    "description": "Gain 1 Energy. Exhaust.",
+    "description_upgraded": "Gain 2 Energy. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ],
+    "star_cost": "",
+    "mp_only": false,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
   },
   {
     "id": "CARD.GIANT_ROCK_TOKEN",
@@ -10693,12 +12192,73 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.JOY_TOKEN",
+    "name": "Joy",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Gain 1 Energy. Draw 1 card. Exhaust.",
+    "description_upgraded": "Gain 2 Energy. Draw 1 card. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.JUDGEMENT_TOKEN",
+    "name": "Judgement",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "If the enemy has 30 or less HP, set their HP to 0. Exhaust.",
+    "description_upgraded": "If the enemy has 40 or less HP, set their HP to 0. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.JUSTICE_TOKEN",
+    "name": "Justice",
+    "character": "Token",
+    "cost": "0",
+    "type": "Attack",
+    "rarity": "",
+    "description": "Deal 30 damage. Exhaust.",
+    "description_upgraded": "Deal 35 damage. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.LUMINESCE",
+    "name": "Luminesce",
+    "character": "Token",
+    "type": "Skill",
+    "rarity": "Token",
+    "energy": "",
+    "description": "Retain. Gain 2 Energy. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Retain"
+    ],
+    "cost": "0",
+    "description_upgraded": "Retain. Gain 3 Energy. Exhaust.",
+    "star_cost": "",
+    "mp_only": false,
+    "fetched_from": "slaythespire.wiki.gg",
+    "fetched_at": "2026-09-15",
+    "cost_upgraded": "",
+    "no_upgrade": false
+  },
+  {
     "id": "CARD.MIND_ROT_TOKEN",
     "name": "Mind Rot",
     "character": "Token",
     "cost": "Unplayable",
     "type": "Status",
-    "rarity": "Token",
+    "rarity": "Special",
     "description": "Draw 1 fewer card each turn.",
     "description_upgraded": "Draw 1 fewer card each turn.",
     "keywords": [
@@ -10718,8 +12278,8 @@
     "cost": "0",
     "type": "Attack",
     "rarity": "Token",
-    "description": "Deal 13 damage. Exhaust.",
-    "description_upgraded": "Deal 16 damage. Exhaust.",
+    "description": "Deal 11 damage. Exhaust.",
+    "description_upgraded": "Deal 13 damage. Exhaust.",
     "keywords": [
       "Exhaust"
     ],
@@ -10795,7 +12355,7 @@
     "character": "Token",
     "cost": "Unplayable",
     "type": "Status",
-    "rarity": "Token",
+    "rarity": "Special",
     "description": "You cannot play more than 3 cards each turn.",
     "description_upgraded": "You cannot play more than 3 cards each turn.",
     "keywords": [],
@@ -10846,6 +12406,20 @@
     "no_upgrade": false
   },
   {
+    "id": "CARD.STRENGTH_TOKEN",
+    "name": "Strength",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Gain 4 Strength. Exhaust.",
+    "description_upgraded": "Gain 5 Strength. Exhaust.",
+    "keywords": [
+      "Strength",
+      "Exhaust"
+    ]
+  },
+  {
     "id": "CARD.SWEEPING_GAZE_TOKEN",
     "name": "Sweeping Gaze",
     "character": "Token",
@@ -10866,38 +12440,535 @@
     "no_upgrade": false
   },
   {
-    "id": "CARD.POUNCE",
-    "name": "Pounce",
-    "character": "Silent",
-    "cost": "2",
+    "id": "CARD.TEMPERANCE_TOKEN",
+    "name": "Temperance",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Token",
+    "description": "Gain 20 Block. Exhaust.",
+    "description_upgraded": "Gain 25 Block. Exhaust.",
+    "keywords": [
+      "Block",
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.THE_CHARIOT_TOKEN",
+    "name": "The Chariot",
+    "character": "Token",
+    "cost": "0",
     "type": "Attack",
-    "rarity": "Uncommon",
-    "description": "Deal 14 damage. The next Skill you play costs 0 Energy.",
-    "description_upgraded": "Deal 20 damage. The next Skill you play costs 0 Energy.",
+    "rarity": "",
+    "description": "Deal 25 damage to ALL enemies. Exhaust.",
+    "description_upgraded": "Deal 30 damage to ALL enemies. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.THE_DEVIL_TOKEN",
+    "name": "The Devil",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Exhaust your Hand. Play the top card of your Draw Pile for each card Exhausted this way. Exhaust.",
+    "description_upgraded": "Exhaust your Hand. Upgrade and play the top card of your Draw Pile for each card Exhausted this way. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.THE_EMPEROR_TOKEN",
+    "name": "The Emperor",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Token",
+    "description": "Gain 3 Energy. Exhaust.",
+    "description_upgraded": "Gain 4 Energy. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.THE_EMPRESS_TOKEN",
+    "name": "The Empress",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Apply 3 Weak. Apply 3 Vulnerable. Exhaust.",
+    "description_upgraded": "Apply 4 Weak. Apply 4 Vulnerable. Exhaust.",
+    "keywords": [
+      "Vulnerable",
+      "Weak",
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.THE_FOOL_TOKEN",
+    "name": "The Fool",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Play 2 random cards from your Hand. Exhaust.",
+    "description_upgraded": "Play 3 random cards from your Hand. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.THE_HANGED_MAN_TOKEN",
+    "name": "The Hanged Man",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Lose 6 HP. Take an extra turn after this one. Exhaust.",
+    "description_upgraded": "",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.THE_HERMIT_TOKEN",
+    "name": "The Hermit",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Token",
+    "description": "Discard a card. Draw 3 cards. Discarded Curses are Exhausted. Exhaust.",
+    "description_upgraded": "Discard a card. Draw 4 cards. Discarded Curses are Exhausted. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Draw",
+      "Discard",
+      "Curse"
+    ]
+  },
+  {
+    "id": "CARD.THE_HIEROPHANT_TOKEN",
+    "name": "The Hierophant",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Token",
+    "description": "Add 3 random Colorless cards into your Hand. Exhaust.",
+    "description_upgraded": "Add 4 random Colorless cards into your Hand. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.THE_HIGH_PRIESTESS_TOKEN",
+    "name": "The High Priestess",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Retain. Draw 4 cards. Exhaust.",
+    "description_upgraded": "Retain. Draw 5 cards. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Retain",
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.THE_LOVERS_TOKEN",
+    "name": "The Lovers",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Fill your Hand with random cards from other characters. Exhaust.",
+    "description_upgraded": "Fill your Hand with random upgraded cards from other characters. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.THE_MAGICIAN_TOKEN",
+    "name": "The Magician",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Gain 3 Orb Slots. Channel 3 random Orbs. Exhaust.",
+    "description_upgraded": "Gain 4 Orb Slots. Channel 4 random Orbs. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Channel"
+    ]
+  },
+  {
+    "id": "CARD.THE_MOON_TOKEN",
+    "name": "The Moon",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Fill your Hand with Shivs. Exhaust.",
+    "description_upgraded": "Fill your Hand with Shivs+. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Shiv"
+    ]
+  },
+  {
+    "id": "CARD.THE_SHOT_TOKEN",
+    "name": "The Shot",
+    "character": "Token",
+    "cost": "0",
+    "type": "Attack",
+    "rarity": "Token",
+    "description": "Shoot an Arrow to deal 20 damage. Exhaust.",
+    "description_upgraded": "Shoot an Arrow to deal 25 damage. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.THE_STAR_TOKEN",
+    "name": "The Star",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Next turn, gain 3 Energy and draw 3 cards. Exhaust.",
+    "description_upgraded": "Next turn, gain 4 Energy and draw 4 cards. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.THE_SUN_TOKEN",
+    "name": "The Sun",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Token",
+    "description": "Draw 2 cards. Gain 2 Energy. Add 2 Soot into your Draw Pile. Exhaust.",
+    "description_upgraded": "Draw 3 cards. Gain 3 Energy. Add 2 Soot into your Draw Pile. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.THE_TOWER_TOKEN",
+    "name": "The Tower",
+    "character": "Token",
+    "cost": "0",
+    "type": "Attack",
+    "rarity": "Token",
+    "description": "Deal 1 damage for each floor traveled. Exhaust.",
+    "description_upgraded": "Deal 2 damage for each floor traveled. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.THE_WORLD_TOKEN",
+    "name": "The World",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Put 5 random cards from your Discard Pile into your Hand. Exhaust.",
+    "description_upgraded": "Put 7 random cards from your Discard Pile into your Hand. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Discard"
+    ]
+  },
+  {
+    "id": "CARD.WASTE_AWAY",
+    "name": "Waste Away",
+    "character": "Token",
+    "cost": "Unplayable",
+    "type": "Status",
+    "rarity": "Special",
+    "description": "Gain 1 less 1 Energy per turn.",
+    "description_upgraded": "Gain 1 less 1 Energy per turn.",
     "keywords": [],
     "fetched_from": "slaythespire.wiki.gg",
     "fetched_at": "2026-09-15",
     "star_cost": "",
     "mp_only": false,
     "cost_upgraded": "",
-    "no_upgrade": false
+    "no_upgrade": true
   },
   {
-    "id": "CARD.WITHER",
-    "name": "Wither",
-    "character": "Status",
+    "id": "CARD.WHEEL_OF_FORTUNE_TOKEN",
+    "name": "Wheel of Fortune",
+    "character": "Token",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "",
+    "description": "Discard your Hand. Draw 7 cards. Exhaust.",
+    "description_upgraded": "Discard your Hand. Draw 9 cards. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Draw",
+      "Discard"
+    ]
+  },
+  {
+    "id": "CARD.APOTHEOSIS",
+    "name": "Apotheosis",
+    "character": "Colorless",
+    "cost": "2",
+    "type": "Skill",
+    "rarity": "Ancient",
+    "description": "Innate. Upgrade ALL your cards. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Innate"
+    ]
+  },
+  {
+    "id": "CARD.APPARITION",
+    "name": "Apparition",
+    "character": "Colorless",
+    "cost": "1",
+    "type": "Skill",
+    "rarity": "Ancient",
+    "description": "Ethereal. Gain 1 Intangible. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Ethereal",
+      "Intangible"
+    ]
+  },
+  {
+    "id": "CARD.BYRD_SWOOP",
+    "name": "Byrd Swoop",
+    "character": "Colorless",
+    "cost": "0",
+    "type": "Attack",
+    "rarity": "Event",
+    "description": "Deal 14 damage."
+  },
+  {
+    "id": "CARD.DESPAIR",
+    "name": "Despair",
+    "character": "Colorless",
+    "cost": "Unplayable",
+    "type": "Skill",
+    "rarity": "Common",
+    "description": "For every 1 Doom you apply, gain 1 Block.",
+    "description_upgraded": "",
+    "keywords": [
+      "Block"
+    ]
+  },
+  {
+    "id": "CARD.DISINTEGRATION",
+    "name": "Disintegration",
+    "character": "Colorless",
     "cost": "Unplayable",
     "type": "Status",
     "rarity": "Status",
-    "description": "Unplayable. At the end of your turn, if this is in your Hand, take 3 damage.",
-    "description_upgraded": "Unplayable. At the end of your turn, if this is in your Hand, take 6 damage.",
-    "keywords": [],
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "",
-    "mp_only": false,
-    "cost_upgraded": "",
-    "no_upgrade": false
+    "description": "At the end of your turn, take 6 damage."
+  },
+  {
+    "id": "CARD.ENLIGHTENMENT",
+    "name": "Enlightenment",
+    "character": "Colorless",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Event",
+    "description": "Reduce the cost of ALL cards in your Hand to 1 this turn. Exhaust.",
+    "description_upgraded": "",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.EXTERMINATE",
+    "name": "Exterminate",
+    "character": "Colorless",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "Event",
+    "description": "Deal 3 damage 4 times to ALL enemies."
+  },
+  {
+    "id": "CARD.FEEDING_FRENZY",
+    "name": "Feeding Frenzy",
+    "character": "Colorless",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Event",
+    "description": "Gain 5 Strength this turn.",
+    "keywords": [
+      "Strength"
+    ]
+  },
+  {
+    "id": "CARD.GIANT_ROCK",
+    "name": "Giant Rock",
+    "character": "Colorless",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "Token",
+    "description": "Deal 16 damage."
+  },
+  {
+    "id": "CARD.IMPALE",
+    "name": "Impale",
+    "character": "Colorless",
+    "cost": "Unplayable",
+    "type": "Skill",
+    "rarity": "Common",
+    "description": "Deal 6 damage. Apply 2 Poison.",
+    "description_upgraded": "",
+    "keywords": [
+      "Poison"
+    ]
+  },
+  {
+    "id": "CARD.LANTERN_KEY",
+    "name": "Lantern Key",
+    "character": "Colorless",
+    "cost": "Unplayable",
+    "type": "Quest",
+    "rarity": "Quest",
+    "description": "Unplayable. Unlocks a special event in the next Act."
+  },
+  {
+    "id": "CARD.MAUL",
+    "name": "Maul",
+    "character": "Colorless",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "Ancient",
+    "description": "Deal 5 damage twice. Increase the damage of ALL Maul cards by 1 this combat."
+  },
+  {
+    "id": "CARD.MIND_ROT",
+    "name": "Mind Rot",
+    "character": "Colorless",
+    "cost": "Unplayable",
+    "type": "Status",
+    "rarity": "Status",
+    "description": "Draw 1 fewer card each turn.",
+    "keywords": [
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.MINION_DIVE_BOMB",
+    "name": "Minion Dive Bomb",
+    "character": "Colorless",
+    "cost": "1",
+    "type": "Attack",
+    "rarity": "Token",
+    "description": "Deal 13 damage. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.MINION_SACRIFICE",
+    "name": "Minion Sacrifice",
+    "character": "Colorless",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Token",
+    "description": "Gain 9 Block. Exhaust.",
+    "keywords": [
+      "Block",
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.MINION_STRIKE",
+    "name": "Minion Strike",
+    "character": "Colorless",
+    "cost": "0",
+    "type": "Attack",
+    "rarity": "Token",
+    "description": "Deal 7 damage. Draw 1 card. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Draw"
+    ]
+  },
+  {
+    "id": "CARD.SLOTH",
+    "name": "Sloth",
+    "character": "Colorless",
+    "cost": "Unplayable",
+    "type": "Status",
+    "rarity": "Status",
+    "description": "You cannot play more than 3 cards each turn."
+  },
+  {
+    "id": "CARD.SPOILS_MAP",
+    "name": "Spoils Map",
+    "character": "Colorless",
+    "cost": "Unplayable",
+    "type": "Quest",
+    "rarity": "Quest",
+    "description": "Unplayable. Marks a site of 600 extra Gold in the next Act."
+  },
+  {
+    "id": "CARD.SQUASH",
+    "name": "Squash",
+    "character": "Colorless",
+    "type": "Attack",
+    "rarity": "Event",
+    "energy": "",
+    "description": "Deal 10 damage. Apply 2 Vulnerable.",
+    "keywords": [
+      "Vulnerable"
+    ],
+    "cost": "1"
+  },
+  {
+    "id": "CARD.SWEEPING_GAZE",
+    "name": "Sweeping Gaze",
+    "character": "Colorless",
+    "cost": "0",
+    "type": "Attack",
+    "rarity": "Token",
+    "description": "Ethereal. Osty deals 10 damage to a random enemy. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Ethereal"
+    ]
+  },
+  {
+    "id": "CARD.WHISTLE",
+    "name": "Whistle",
+    "character": "Colorless",
+    "cost": "3",
+    "type": "Attack",
+    "rarity": "Ancient",
+    "description": "Deal 33 damage. Stun the enemy. Exhaust.",
+    "keywords": [
+      "Exhaust"
+    ]
+  },
+  {
+    "id": "CARD.WISH",
+    "name": "Wish",
+    "character": "Colorless",
+    "cost": "0",
+    "type": "Skill",
+    "rarity": "Ancient",
+    "description": "Put a card from your Draw Pile into your Hand. Exhaust.",
+    "keywords": [
+      "Exhaust",
+      "Draw"
+    ]
   },
   {
     "id": "CARD.CHRYSALIS",
@@ -10977,25 +13048,6 @@
     "keywords": []
   },
   {
-    "id": "CARD.PRODUCTION",
-    "name": "Production",
-    "character": "Colorless",
-    "cost": "0",
-    "type": "Skill",
-    "rarity": "Uncommon",
-    "description": "Gain 2 Energy. Exhaust.",
-    "description_upgraded": "Gain 3 Energy. Exhaust.",
-    "keywords": [
-      "Exhaust"
-    ],
-    "star_cost": "",
-    "mp_only": false,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
     "id": "CARD.QUICK_SLASH",
     "name": "Quick Slash",
     "character": "Colorless",
@@ -11073,24 +13125,6 @@
     "keywords": []
   },
   {
-    "id": "CARD.THE_BALL",
-    "name": "The Ball",
-    "character": "Colorless",
-    "cost": "1",
-    "type": "Attack",
-    "rarity": "Uncommon",
-    "description": "Deal 10 damage. Increase this card's damage by 10 this combat and give it to a random ally.",
-    "description_upgraded": "Deal 10 damage. Increase this card's damage by 15 this combat and give it to a random ally.",
-    "keywords": [],
-    "last_changed": "v0.109.0",
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "",
-    "mp_only": true,
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
     "id": "CARD.TRAINING_STRIKE",
     "name": "Training Strike",
     "character": "Colorless",
@@ -11135,369 +13169,6 @@
     "keywords": []
   },
   {
-    "id": "CARD.HIBERNATE",
-    "name": "Hibernate",
-    "character": "Defect",
-    "cost": "2",
-    "type": "Skill",
-    "rarity": "Uncommon",
-    "description": "This turn, your Frost grants ALL allies Block. Channel 2 Frost.",
-    "description_upgraded": "This turn, your Frost grants ALL allies Block. Channel 3 Frost.",
-    "keywords": [
-      "Block",
-      "Channel",
-      "Frost"
-    ],
-    "star_cost": "",
-    "mp_only": true,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.IMITATION_LEARNING",
-    "name": "Imitation Learning",
-    "character": "Defect",
-    "cost": "1",
-    "type": "Skill",
-    "rarity": "Rare",
-    "description": "Choose another player. The next 2 times they play a Power, you play a copy of it. Exhaust.",
-    "description_upgraded": "Choose another player. The next 3 times they play a Power, you play a copy of it. Exhaust.",
-    "keywords": [
-      "Exhaust"
-    ],
-    "star_cost": "",
-    "mp_only": true,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.ONE_FOR_ALL",
-    "name": "One for All",
-    "character": "Defect",
-    "cost": "1",
-    "type": "Power",
-    "rarity": "Rare",
-    "description": "EVERYONE'S 0 energy Attacks deal 3 additional damage.",
-    "description_upgraded": "EVERYONE'S 0 energy Attacks deal 4 additional damage.",
-    "keywords": [],
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "",
-    "mp_only": true,
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.SCAVENGE",
-    "name": "Scavenge",
-    "character": "Defect",
-    "cost": "1",
-    "type": "Skill",
-    "rarity": "Uncommon",
-    "description": "Exhaust a card. Next turn, gain 2 Energy.",
-    "description_upgraded": "Exhaust a card. Next turn, gain 3 Energy.",
-    "keywords": [
-      "Exhaust"
-    ],
-    "star_cost": "",
-    "mp_only": false,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.TURBO",
-    "name": "TURBO",
-    "character": "Defect",
-    "cost": "0",
-    "type": "Skill",
-    "rarity": "Common",
-    "description": "Gain 2 Energy. Add a Void into your Discard Pile.",
-    "description_upgraded": "Gain 3 Energy. Add a Void into your Discard Pile.",
-    "keywords": [
-      "Discard",
-      "Void"
-    ],
-    "star_cost": "",
-    "mp_only": false,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.ABUNDANCE_EVENT",
-    "name": "Abundance",
-    "character": "Event",
-    "cost": "1",
-    "type": "Skill",
-    "rarity": "Event",
-    "description": "Choose 1 of 3 Powers to add into your Hand. It's free to play this turn. Exhaust.",
-    "description_upgraded": "Choose 1 of 3 Powers to add into your Hand. It's free to play this turn. Exhaust.",
-    "keywords": [
-      "Exhaust"
-    ],
-    "introduced": "v0.109.0",
-    "branch": "beta",
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "",
-    "mp_only": false,
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.MAD_SCIENCE",
-    "name": "Mad Science",
-    "character": "Event",
-    "cost": "1",
-    "type": "Variable",
-    "rarity": "Event",
-    "description": "Customized at Tinker Time. Its card type and effects depend on your choices.",
-    "description_upgraded": "Innate. Its card type and effects depend on your choices at Tinker Time.",
-    "keywords": [],
-    "fetched_from": "reviewed native model and wiki.gg variants",
-    "fetched_at": "2026-09-22",
-    "star_cost": "",
-    "mp_only": false,
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.OUTMANEUVER",
-    "name": "Outmaneuver",
-    "character": "Event",
-    "cost": "1",
-    "type": "Skill",
-    "rarity": "Event",
-    "description": "Next turn, gain 2 Energy.",
-    "description_upgraded": "Next turn, gain 3 Energy.",
-    "keywords": [],
-    "star_cost": "",
-    "mp_only": false,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.BLAZE",
-    "name": "Blaze",
-    "character": "Ironclad",
-    "cost": "2",
-    "type": "Skill",
-    "rarity": "Uncommon",
-    "description": "Give another player 5 Strength.",
-    "description_upgraded": "Give another player 7 Strength.",
-    "keywords": [
-      "Strength"
-    ],
-    "star_cost": "",
-    "mp_only": true,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.MIDNIGHT",
-    "name": "Midnight",
-    "character": "Ironclad",
-    "cost": "12",
-    "type": "Attack",
-    "rarity": "Rare",
-    "description": "Deal 60 damage. Costs 1 Energy less for each card Exhausted this combat by ANYONE.",
-    "description_upgraded": "Deal 72 damage. Costs 1 Energy less for each card Exhausted this combat by ANYONE.",
-    "keywords": [
-      "Exhaust"
-    ],
-    "last_changed": "v0.109.0",
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "",
-    "mp_only": true,
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.OUTRAGE",
-    "name": "Outrage",
-    "character": "Ironclad",
-    "cost": "0",
-    "type": "Attack",
-    "rarity": "Uncommon",
-    "description": "Deal 9 damage. Add a copy of this card into EVERYONE'S Discard Pile.",
-    "description_upgraded": "Deal 13 damage. Add a copy of this card into EVERYONE'S Discard Pile.",
-    "keywords": [
-      "Discard"
-    ],
-    "star_cost": "",
-    "mp_only": true,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.CACOPHONY",
-    "name": "Cacophony",
-    "character": "Necrobinder",
-    "cost": "2",
-    "type": "Power",
-    "rarity": "Rare",
-    "description": "Every 33 cards drawn by ALL players, deal 66 damage to a random enemy.",
-    "description_upgraded": "Every 33 cards drawn by ALL players, deal 99 damage to a random enemy.",
-    "keywords": [
-      "Draw"
-    ],
-    "star_cost": "",
-    "mp_only": true,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.SOULBOUND",
-    "name": "Soulbound",
-    "character": "Necrobinder",
-    "cost": "1",
-    "type": "Power",
-    "rarity": "Uncommon",
-    "description": "Choose an ally. Whenever you create a Soul, add a Soul to their Draw Pile.",
-    "description_upgraded": "Innate. Choose an ally. Whenever you create a Soul, add a Soul to their Draw Pile.",
-    "keywords": [
-      "Draw",
-      "Soul"
-    ],
-    "star_cost": "",
-    "mp_only": true,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.TRANSFIGURE",
-    "name": "Transfigure",
-    "character": "Necrobinder",
-    "cost": "1",
-    "type": "Skill",
-    "rarity": "Rare",
-    "description": "Add Replay to a card in your Hand. It costs an extra 1 Energy. Exhaust.",
-    "description_upgraded": "Add Replay to a card in your Hand. It costs an extra 1 Energy.",
-    "keywords": [
-      "Exhaust"
-    ],
-    "star_cost": "",
-    "mp_only": false,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.UNDERWORLD",
-    "name": "Underworld",
-    "character": "Necrobinder",
-    "cost": "2",
-    "type": "Skill",
-    "rarity": "Uncommon",
-    "description": "Whenever other players deal attack damage this turn, apply that much Doom. Exhaust.",
-    "description_upgraded": "Whenever other players deal attack damage this turn, apply that much Doom.",
-    "keywords": [
-      "Exhaust"
-    ],
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "",
-    "mp_only": true,
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.VEILPIERCER",
-    "name": "Veilpiercer",
-    "character": "Necrobinder",
-    "cost": "1",
-    "type": "Attack",
-    "rarity": "Uncommon",
-    "description": "Deal 10 damage. The next Ethereal card you play costs 0 Energy.",
-    "description_upgraded": "Deal 13 damage. The next Ethereal card you play costs 0 Energy.",
-    "keywords": [
-      "Ethereal"
-    ],
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "",
-    "mp_only": false,
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.DOWSING_QUEST",
-    "name": "Dowsing",
-    "character": "Quest",
-    "cost": "Unplayable",
-    "type": "Quest",
-    "rarity": "Quest",
-    "description": "Unplayable. After entering 5 more ? rooms, transforms into Abundance.",
-    "description_upgraded": "Unplayable. After entering 5 more ? rooms, transforms into Abundance.",
-    "keywords": [],
-    "introduced": "v0.109.0",
-    "branch": "beta",
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "",
-    "mp_only": false,
-    "cost_upgraded": "",
-    "no_upgrade": true
-  },
-  {
-    "id": "CARD.CONSTELLATION",
-    "name": "Constellation",
-    "character": "Regent",
-    "cost": "0",
-    "type": "Skill",
-    "rarity": "Uncommon",
-    "description": "Another player draws 1 card, gains 1 Energy, and gains 9 Block.",
-    "description_upgraded": "Another player draws 1 card, gains 1 Energy, and gains 12 Block.",
-    "keywords": [
-      "Block",
-      "Draw"
-    ],
-    "star_cost": "2",
-    "mp_only": true,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.PLOT",
-    "name": "Plot",
-    "character": "Regent",
-    "cost": "1",
-    "type": "Skill",
-    "rarity": "Uncommon",
-    "description": "Next turn, ALL players draw 2 cards.",
-    "description_upgraded": "Next turn, ALL players draw 3 cards.",
-    "keywords": [
-      "Draw"
-    ],
-    "star_cost": "",
-    "mp_only": true,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
     "id": "CARD.RESERVES",
     "name": "Reserves",
     "character": "Regent",
@@ -11507,139 +13178,5 @@
     "description": "If you don't have enough 1 Energy for a card, 21 Star are used per 1 Energy instead.",
     "description_upgraded": "",
     "keywords": []
-  },
-  {
-    "id": "CARD.ROYAL_GAMBLE",
-    "name": "Royal Gamble",
-    "character": "Regent",
-    "cost": "0",
-    "type": "Skill",
-    "rarity": "Uncommon",
-    "description": "Gain 9 Star. Exhaust.",
-    "description_upgraded": "Retain. Gain 9 Star. Exhaust.",
-    "keywords": [
-      "Exhaust"
-    ],
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "5",
-    "mp_only": false,
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.TUTOR",
-    "name": "Tutor",
-    "character": "Regent",
-    "cost": "1",
-    "type": "Skill",
-    "rarity": "Rare",
-    "description": "Another player chooses a card in their Draw Pile to add into their Hand.",
-    "description_upgraded": "Another player chooses a card in their Draw Pile to add into their Hand.",
-    "keywords": [
-      "Draw"
-    ],
-    "introduced": "v0.109.0",
-    "branch": "beta",
-    "mp_only": true,
-    "star_cost": "",
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "0",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.BLADE_SYMPHONY",
-    "name": "Blade Symphony",
-    "character": "Silent",
-    "cost": "2",
-    "type": "Skill",
-    "rarity": "Uncommon",
-    "description": "Add 2 Shiv to ALL players' Hands.",
-    "description_upgraded": "Add 2 Shiv to ALL players' Hands.",
-    "keywords": [
-      "Shiv"
-    ],
-    "last_changed": "v0.109.0",
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "",
-    "mp_only": true,
-    "cost_upgraded": "1",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.CONCOCT",
-    "name": "Concoct",
-    "character": "Silent",
-    "cost": "0",
-    "type": "Skill",
-    "rarity": "Uncommon",
-    "description": "Choose another player. Whenever their Attacks deal unblocked damage this turn, they apply 3 Poison.",
-    "description_upgraded": "Choose another player. Whenever their Attacks deal unblocked damage this turn, they apply 4 Poison.",
-    "keywords": [
-      "Block",
-      "Poison"
-    ],
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "",
-    "mp_only": true,
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.FADE",
-    "name": "Fade",
-    "character": "Silent",
-    "cost": "0",
-    "type": "Skill",
-    "rarity": "Uncommon",
-    "description": "Retain. Another player gains 6 Dexterity this turn.",
-    "description_upgraded": "Retain. Another player gains 9 Dexterity this turn.",
-    "keywords": [
-      "Dexterity",
-      "Retain"
-    ],
-    "star_cost": "",
-    "mp_only": true,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.TACTICIAN",
-    "name": "Tactician",
-    "character": "Silent",
-    "cost": "3",
-    "type": "Skill",
-    "rarity": "Uncommon",
-    "description": "Sly. Gain 1 Energy.",
-    "description_upgraded": "Sly. Gain 2 Energy.",
-    "keywords": [],
-    "star_cost": "",
-    "mp_only": false,
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "cost_upgraded": "",
-    "no_upgrade": false
-  },
-  {
-    "id": "CARD.SCARE",
-    "name": "Sidestep",
-    "character": "Silent",
-    "cost": "0",
-    "type": "Skill",
-    "rarity": "Uncommon",
-    "description": "Next turn, gain 1 Energy.",
-    "description_upgraded": "Next turn, gain 2 Energy.",
-    "keywords": [],
-    "fetched_from": "slaythespire.wiki.gg",
-    "fetched_at": "2026-09-15",
-    "star_cost": "",
-    "mp_only": false,
-    "cost_upgraded": "",
-    "no_upgrade": false
   }
 ]

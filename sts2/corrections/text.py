@@ -67,44 +67,6 @@ OVERRIDES: list[dict] = [
         "replace": {"star_cost": "1"},
     },
     {
-        "id": "CARD.EXPECT_A_FIGHT",
-        "source": "v0.111.0 (2026-08-14)",
-        "verbatim": True,
-        "note": (
-            'Reworked: "Uncommon - Skill - Cost 3 - Gain 15(16) Block. Gains '
-            '5(8) additional Block for each Strength you have." The wiki still '
-            "serves the pre-v0.109.0 text, which v0.109.0 had already removed "
-            'the "cannot gain additional Energy" clause from.'
-        ),
-        "expect": {
-            "cost": "2",
-            # The wiki still carries the pre-rework upgrade discount (2 -> 1).
-            # Pinning the base cost without this one would leave the card
-            # claiming an upgraded cost lower than its own base.
-            "cost_upgraded": "1",
-            "description": (
-                "Gain 1 Energy for each Attack in your Hand. You cannot gain "
-                "additional Energy this turn"
-            ),
-            "description_upgraded": (
-                "Gain 1 Energy for each Attack in your Hand. You cannot gain "
-                "additional Energy this turn"
-            ),
-        },
-        "replace": {
-            "cost": "3",
-            # v0.111.0 gives one cost, "Cost 3", with the upgrade changing only
-            # the Block numbers -- so upgrading no longer changes the cost.
-            "cost_upgraded": "",
-            "description": (
-                "Gain 15 Block. Gains 5 additional Block for each Strength you have."
-            ),
-            "description_upgraded": (
-                "Gain 16 Block. Gains 8 additional Block for each Strength you have."
-            ),
-        },
-    },
-    {
         "id": "CARD.BRIGHTEST_FLAME",
         "source": "v0.111.0 (2026-08-14)",
         "verbatim": True,

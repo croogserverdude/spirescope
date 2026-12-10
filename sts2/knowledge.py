@@ -812,7 +812,7 @@ class KnowledgeBase:
 
         # Filter out discovered/unknown-type cards for ratio checks
         typed_cards = [c for c in cards if c.type != "Unknown"
-                       and (not version or c.traits_version == version or c.source == "mod")]
+                       and (not version or not c.traits_version or c.traits_version == version or c.source == "mod")]
 
         # Count types
         attacks = [c for c in typed_cards if c.type == "Attack"]
@@ -855,7 +855,7 @@ class KnowledgeBase:
                 cost = "Unknown"
             cost_curve[cost] = cost_curve.get(cost, 0) + 1
             by_type = cost_curve_by_type.setdefault(cost, {})
-            kind = c.type if not version or c.traits_version == version or c.source == "mod" else "Unknown"
+            kind = c.type if not version or not c.traits_version or c.traits_version == version or c.source == "mod" else "Unknown"
             by_type[kind] = by_type.get(kind, 0) + 1
             if cost.isdigit():
                 numeric_costs.append(int(cost))

@@ -323,7 +323,7 @@
           "Quiver",
           "Exercise Mat"
         ],
-        "strategy": "Song Bow gives free Aim every fight. Pair Aim with multi-hit Shoot cards so every hit benefits. Don't flood the deck with Shoot cards \u2014 you only start with one Arrow. Use Quiver for extra Arrows and Dislodge cards to recover the Arrow faster."
+        "strategy": "Song Bow starts every fight with 6 Aim. Foolish Shot (15/20) + 6 Aim \u2248 21\u201326 damage for 1 Energy. Heavy Shot applies Aim \u00d73 (\u00d74 upgraded): 16 base + 6\u00d73 = 34 damage, or ~41 with Archery\u2019s extra Aim. Twin Shot (7\u00d72 / 10\u00d72) multiplies Aim on both hits. Melodic Shot adds +1 hit per Melody (12 base). Brace (X: 8/11 Aim \u00d7 X) into Repeat Shot (13/16 \u00d7 X) can delete bosses. Serrated Arrows makes the Impaled target take 50/75% more Attack damage, so recovery hits also scale."
       },
       {
         "name": "Melody Symphony",
@@ -343,7 +343,7 @@
           "Conductor's Baton",
           "Bottled Song"
         ],
-        "strategy": "Draft cheap Cho commons early for Block and Melody activation. Motif draws on Melody gain. Wah Symphony deals AoE that scales with every Wah/Cho/Ki card in hand. Aim for all three Melodies to unlock the biggest payoffs."
+        "strategy": "Wah Symphony deals 6 AoE + 4 (6 upgraded) per Cho/Ki card in the deck. With ~8 Melody cards this is already 38\u201354 AoE. Coda is 40/55 damage and costs 2 less Energy per Melody (0-cost with 3 Melodies). Wah Blast is 14/18 AoE and hits twice if Cho or Ki is active \u2192 28\u201336. Motif draws 1 on every Melody gain, so a turn that activates all three Melodies also cycles hard. Wah Cho Ki itself is 8 damage + 8 Block + draw (10/10/2 upgraded) and grants all three Melodies at once."
       },
       {
         "name": "Sadness to Joy",
@@ -361,7 +361,7 @@
           "Fertilizer",
           "Crystalline Euphoria"
         ],
-        "strategy": "Sadness is a liability without an outlet. Only take it when you have Growth (exhaust for Stretch), Ecstasy, or Anguish (damage per Sadness created). Vitriol and Rummage are efficient generators. Avoid pure Sadness packages early."
+        "strategy": "Anguish: 6 + 6 per Sadness created this combat (7+7 upgraded). After 4 Sadness it is already 30/35 damage for 1 Energy. Vitriol (0-cost) creates 2 Sadness while applying Weak. Growth turns Sadness into Stretch (or Block on the current wording). All Is Well gives 4 Block every time you create a Sadness. Punch of Joy converts one Sadness into Joy while dealing 14 damage."
       },
       {
         "name": "Stretch Block",
@@ -377,12 +377,13 @@
           "Exercise Mat",
           "Whittling Knife"
         ],
-        "strategy": "Play Stretch cards before Block cards. Cho Firm while holding an Arrow applies Block twice and therefore doubles Stretch. Strong Act 1 survival that pairs with either Melody or Arrow decks."
+        "strategy": "Deep Stretch grants 7/10 Stretch + draw. Cho Firm grants Block twice if you still hold an Arrow, so Stretch applies twice. Blossom Shot turns Aim into Stretch equal to damage dealt (11/14 + Aim). Hidden Roots adds 3/4 Stretch at the start of every turn. Sequence Stretch cards before any Block card for maximum value."
       }
     ],
     "general_tips": [
       "Song Bow gives 6 Aim at the start of every combat \u2014 upgrade Foolish Shot early for strong Act 1 damage",
       "You only start with one Arrow; limit Shoot cards and prioritize Dislodge / recovery tools",
+      "Concrete early damage: Foolish Shot 15 + Song Bow\u2019s 6 Aim \u2248 21 for 1 Energy; Heavy Shot multiplies Aim \u00d73",
       "Aim is spent on the next Shoot \u2014 multi-hit Shoot cards (Rapid Shot, Melodic Shot, Repeat Shot) get the most value",
       "Melody (Wah/Cho/Ki) is the most consistent long-term package; draft Cho commons first for Block + activation",
       "Sadness clogs your hand; only take it when you already have a conversion or payoff (Growth, Ecstasy, Anguish)",
